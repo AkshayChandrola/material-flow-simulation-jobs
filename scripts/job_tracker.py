@@ -108,6 +108,30 @@ SIMULATION_TOOLS = re.compile(
     r"\barena simulation\b",
     re.IGNORECASE,
 )
+NON_TARGET_ROLE_TERMS = re.compile(
+    r"\b(?:hr|human resources|personalwesen|personalreferent\w*|recruit\w*|"
+    r"sales|vertrieb\w*|verkauf\w*|key[\s-]*account|business development|"
+    r"einkauf\w*|procurement|purchasing|(?:project|projekt)?controller\w*|"
+    r"controlling|finance|accountant\w*|buchhaltung|marketing|"
+    r"full[\s-]*stack|frontend|backend|systemadministrator\w*|"
+    r"system administrator|it support|initiativ\w*)\b",
+    re.IGNORECASE,
+)
+TECHNICAL_ROLE_TERMS = re.compile(
+    r"\b(?:\w*ingenieur\w*|engineer\w*|techniker\w*|technician\w*|"
+    r"technologist\w*|developer\w*|entwickler\w*|consultant\w*|berater\w*|"
+    r"planner\w*|planer\w*|projektleiter\w*|project manager|project engineer)\b",
+    re.IGNORECASE,
+)
+INTRALOGISTICS_TECH_TERMS = re.compile(
+    r"\bautostore\b|\bas[/\s-]*rs\b|\bautomated storage and retrieval\b|"
+    r"\bmaterial[\s-]*handling\b",
+    re.IGNORECASE,
+)
+WAREHOUSE_SYSTEM_TERMS = re.compile(
+    r"\bwarehouse management(?: system)?\b|\bwms\b",
+    re.IGNORECASE,
+)
 START_MARKER = "<!-- jobs:start -->"
 END_MARKER = "<!-- jobs:end -->"
 
@@ -155,14 +179,34 @@ def find_country(location: str) -> str | None:
 
 
 def is_relevant(title: str, description: str, tags: str = "") -> bool:
+    if NON_TARGET_ROLE_TERMS.search(title):
+        return False
+    title_text = " ".join((title, tags))
+    description_text = " ".join((description, tags))
     title_context = bool(CONTEXT_TERMS.search(title))
-    if MATERIAL_TERMS.search(" ".join((title, description, tags))):
+    if MATERIAL_TERMS.search(title) and TECHNICAL_ROLE_TERMS.search(title):
+        return True
+    if INTRALOGISTICS_TECH_TERMS.search(title) and TECHNICAL_ROLE_TERMS.search(title):
+        return True
+    if WAREHOUSE_SYSTEM_TERMS.search(title) and re.search(
+        r"\b(?:software|project|product|solution|system)\b", title, re.IGNORECASE
+    ):
         return True
     if title_context and (SIMULATION_TERMS.search(title) or PLANNING_TERMS.search(title)):
         return True
-    if ROLE_TERMS.search(title) and CONTEXT_TERMS.search(" ".join((description, tags))):
+    if ROLE_TERMS.search(title) and CONTEXT_TERMS.search(description_text):
         return True
-    if SIMULATION_TOOLS.search(" ".join((title, description, tags))) and (
+    if (
+        TECHNICAL_ROLE_TERMS.search(title)
+        and CONTEXT_TERMS.search(description_text)
+        and MATERIAL_TERMS.search(description_text)
+        and (
+            SIMULATION_TERMS.search(description_text)
+            or PLANNING_TERMS.search(description_text)
+        )
+    ):
+        return True
+    if SIMULATION_TOOLS.search(" ".join((title_text, description))) and (
         title_context or ROLE_TERMS.search(title)
     ):
         return True
@@ -475,7 +519,8 @@ def merge_with_previous(
     current_ids = {identity(job) for job in merged}
     for old_job in previous:
         key = identity(old_job)
-        if key not in current_ids:
+        title = str(old_job.get("title") or "")
+        if key not in current_ids and is_relevant(title, ""):
             merged.append({
                 str(field): str(value or "")
                 for field, value in old_job.items()
@@ -655,7 +700,13 @@ def main(argv: list[str] | None = None) -> int:
             json.dumps(build_stats(jobs, today, updated_at), indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
         )
-        print(f"Published {len(jobs)} matching jobs from {len(collected)} fetched listings.")
+        fresh_ids = {identity(job) for job in collected}
+        refreshed_count = sum(identity(job) in fresh_ids for job in jobs)
+        retained_count = len(jobs) - refreshed_count
+        print(
+            f"Published {len(jobs)} matching jobs "
+            f"({refreshed_count} refreshed, {retained_count} retained)."
+        )
         if errors:
             print(f"{len(errors)} source(s) failed; see warnings above.", file=sys.stderr)
         return 0

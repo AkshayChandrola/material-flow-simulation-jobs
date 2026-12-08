@@ -48,6 +48,10 @@ class RelevanceTests(unittest.TestCase):
             ("Logistics Planning Specialist", "", ""),
             ("Simulation Engineer", "Designing intralogistics systems", ""),
             ("Warehouse Simulation Software Developer", "Experience with FlexSim", ""),
+            ("Mechanical Engineer", "Design material flow simulations for intralogistics systems", ""),
+            ("Projektingenieur Materialflusssimulation", "", ""),
+            ("Techniker AutoStore", "", ""),
+            ("Software Project Manager (Warehouse Management)", "", ""),
         )
         for title, description, tags in accepted:
             with self.subTest(title=title):
@@ -63,6 +67,13 @@ class RelevanceTests(unittest.TestCase):
             ("Marketing Manager", "Our logistics teams plan production simulations", ""),
             ("Senior CAE and AI Expert", "Experience with manufacturing simulations", ""),
             ("Senior Comms Strategist", "Production content planning and simultaneous launches", ""),
+            ("HR Specialist", "Join our intralogistics company and support HR operations", ""),
+            ("Full Stack Developer", "Build software for our intralogistics business", ""),
+            ("Evaluation Engineer, Applied AI", "AI for manufacturing and production planning", ""),
+            ("Mechanical Engineer", "Design machines for manufacturing and production simulations", ""),
+            ("Einkaufsleiter (m/w/d) Intralogistik", "", ""),
+            ("Key Account Manager (m/w/d) - Intralogistik", "", ""),
+            ("Initiativbewerbung", "Material flow simulation", ""),
         )
         for title, description, tags in rejected:
             with self.subTest(title=title):
@@ -109,6 +120,11 @@ class JobLifecycleTests(unittest.TestCase):
                 "country": "France", "url": "https://jobs.example/2",
                 "posted_at": "2026-12-03", "first_seen": "2026-12-03", "source": "Previous",
             },
+            {
+                "title": "HR Specialist", "company": "C", "location": "Berlin",
+                "country": "Germany", "url": "https://jobs.example/3",
+                "posted_at": "2026-12-04", "first_seen": "2026-12-04", "source": "Previous",
+            },
         ]
         current = [{
             "title": "Updated role title", "company": "A", "location": "Berlin, Germany",
@@ -122,6 +138,7 @@ class JobLifecycleTests(unittest.TestCase):
         self.assertEqual(updated["source"], "Current")
         self.assertEqual(updated["first_seen"], "2026-12-02")
         self.assertIn("https://jobs.example/2", {job["url"] for job in result})
+        self.assertNotIn("https://jobs.example/3", {job["url"] for job in result})
 
     def test_removes_jobs_older_than_retention_window(self):
         jobs = [
