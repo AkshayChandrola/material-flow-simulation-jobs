@@ -7,7 +7,7 @@ The collector uses public job-board feeds and official career listings from Arbe
 ## Live job dashboard
 
 <!-- jobs:start -->
-**33 active jobs above 70% profile fit** · **Target:** 50 (**shortfall: 17**) · **Retained:** 0 · **Last scan:** 2026-12-08 11:45 UTC · **Refresh:** every 8 hours (UTC)
+**33 active jobs above 70% profile fit** · **Target:** 50 (**shortfall: 17**) · **Retained:** 0 · **Last scan:** 2026-12-08 11:47 UTC · **Refresh:** every 8 hours (UTC)
 
 [All jobs JSON](data/jobs.json) · [Country/source statistics](data/stats.json)
 
