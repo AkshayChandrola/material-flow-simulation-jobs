@@ -12,6 +12,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
+from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
@@ -22,6 +23,7 @@ DEFAULT_README = ROOT / "README.md"
 DEFAULT_OUTPUT = ROOT / "data" / "jobs.json"
 DEFAULT_STATS = ROOT / "data" / "stats.json"
 MAX_AGE_DAYS = 30
+TARGET_ACTIVE_JOBS = 50
 MAX_ARBEITNOW_PAGES = 10
 USER_AGENT = "material-flow-job-tracker/1.0 (+https://github.com/AkshayChandrola/material-flow-simulation-jobs)"
 
@@ -132,6 +134,37 @@ WAREHOUSE_SYSTEM_TERMS = re.compile(
     r"\bwarehouse management(?: system)?\b|\bwms\b",
     re.IGNORECASE,
 )
+DOMAIN_BOARD_ROLE_TERMS = re.compile(
+    r"\b(?:engineer\w*|ingenieur\w*|techniker\w*|technician\w*|technologist\w*|"
+    r"developer\w*|designer\w*|specialist\w*|planer\w*|planner\w*|project manager|"
+    r"projektleiter\w*|supervisor|electrician|fitter|commission\w*|installation|"
+    r"maintenance|service engineer|system integration|process engineer|solution engineer)\b",
+    re.IGNORECASE,
+)
+DOMAIN_BOARD_SPECIFIC_TERMS = re.compile(
+    r"\b(?:simulation\w*|controls?|steuerung\w*|automation|automatis\w*|"
+    r"mechatron\w*|mechanical|electrical|logistical|logistics|logistik\w*|"
+    r"warehouse|intralogistics?|intralogistik\w*|material[\s-]*(?:flow|handling)|"
+    r"fleet|robot\w*|shuttle|conveyor|scada|plc|agv|as[/\s-]*rs|"
+    r"installation|commission\w*|electrician|"
+    r"sap ewm|system integration)\b",
+    re.IGNORECASE,
+)
+DOMAIN_BOARD_TECHNICAL_CATEGORIES = {
+    "engineering",
+    "engineering (electrical/mechanical)",
+    "installation & commissioning",
+    "installation / commissioning",
+    "on site services",
+    "project management",
+    "production & manufacturing",
+    "customer care / services",
+}
+DOMAIN_BOARD_NON_TARGET_CATEGORIES = {
+    "sales",
+    "internal services",
+    "administration & facility",
+}
 START_MARKER = "<!-- jobs:start -->"
 END_MARKER = "<!-- jobs:end -->"
 
@@ -178,9 +211,24 @@ def find_country(location: str) -> str | None:
     return None
 
 
-def is_relevant(title: str, description: str, tags: str = "") -> bool:
+def is_relevant(
+    title: str, description: str, tags: str = "", domain_employer: bool = False
+) -> bool:
     if NON_TARGET_ROLE_TERMS.search(title):
         return False
+    if domain_employer:
+        category = tags.casefold().strip()
+        if category in DOMAIN_BOARD_NON_TARGET_CATEGORIES:
+            return False
+        if category in DOMAIN_BOARD_TECHNICAL_CATEGORIES:
+            return bool(
+                DOMAIN_BOARD_ROLE_TERMS.search(title)
+                or DOMAIN_BOARD_SPECIFIC_TERMS.search(title)
+            )
+        return bool(
+            DOMAIN_BOARD_SPECIFIC_TERMS.search(title)
+            and DOMAIN_BOARD_ROLE_TERMS.search(title)
+        )
     title_text = " ".join((title, tags))
     description_text = " ".join((description, tags))
     title_context = bool(CONTEXT_TERMS.search(title))
@@ -237,6 +285,7 @@ def make_job(
     posted_at: Any,
     source: str,
     tags: Any = "",
+    domain_employer: bool = False,
     now: date | None = None,
 ) -> dict[str, str] | None:
     title_text = html.unescape(str(title or "")).strip()
@@ -248,7 +297,7 @@ def make_job(
     country = find_country(location_text)
     if not title_text or not link or country is None:
         return None
-    if not is_relevant(title_text, description_text, tags_text):
+    if not is_relevant(title_text, description_text, tags_text, domain_employer):
         return None
     today = (now or datetime.now(timezone.utc).date()).isoformat()
     return {
@@ -259,7 +308,11 @@ def make_job(
         "url": link,
         "posted_at": parse_date(posted_at) or "",
         "first_seen": today,
+        "last_seen": today,
+        "status": "active",
         "source": source,
+        "tags": tags_text,
+        "domain_employer": "true" if domain_employer else "false",
     }
 
 
@@ -267,6 +320,165 @@ def fetch_json(url: str) -> Any:
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
     with urllib.request.urlopen(request, timeout=30) as response:
         return json.loads(response.read().decode("utf-8"))
+
+
+def fetch_html(url: str) -> str:
+    request = urllib.request.Request(
+        url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"}
+    )
+    with urllib.request.urlopen(request, timeout=30) as response:
+        encoding = response.headers.get_content_charset() or "utf-8"
+        return response.read().decode(encoding)
+
+
+class KnappListingParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.country = ""
+        self.heading = False
+        self.heading_text: list[str] = []
+        self.job: dict[str, Any] | None = None
+        self.div_depth = 0
+        self.field: str | None = None
+        self.field_depth = 0
+        self.fields: dict[str, list[str]] = {}
+        self.jobs: list[dict[str, Any]] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        attributes = dict(attrs)
+        classes = (attributes.get("class") or "").split()
+        if tag == "h3" and "country-name" in classes:
+            self.heading = True
+            self.heading_text = []
+        if tag == "a" and {"job", "table-row"}.issubset(classes):
+            self.job = {
+                "url": attributes.get("href") or "",
+                "country": self.country,
+                "category": attributes.get("data-function") or "",
+            }
+            self.fields = {}
+            self.div_depth = 0
+            self.field = None
+        if tag == "div" and self.job is not None:
+            self.div_depth += 1
+            for field, class_name in (
+                ("title", "job-name"),
+                ("company", "job-company"),
+                ("location", "job-location"),
+            ):
+                if class_name in classes:
+                    self.field = field
+                    self.field_depth = self.div_depth
+                    self.fields[field] = []
+
+    def handle_data(self, data: str) -> None:
+        if self.heading:
+            self.heading_text.append(data)
+        if self.job is not None and self.field:
+            self.fields[self.field].append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "h3" and self.heading:
+            self.country = " ".join(self.heading_text).strip()
+            self.heading = False
+        if tag == "div" and self.job is not None:
+            if self.field and self.div_depth == self.field_depth:
+                self.field = None
+            self.div_depth = max(0, self.div_depth - 1)
+        if tag == "a" and self.job is not None:
+            self.job.update({
+                key: " ".join(values).strip()
+                for key, values in self.fields.items()
+            })
+            self.jobs.append(self.job)
+            self.job = None
+            self.field = None
+
+
+class TgwListingParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.job: dict[str, Any] | None = None
+        self.jobs: list[dict[str, Any]] = []
+        self.div_depth = 0
+        self.part_depth = 0
+        self.part: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        attributes = dict(attrs)
+        classes = (attributes.get("class") or "").split()
+        if tag == "a" and "jobItem" in classes:
+            self.job = {
+                "title": attributes.get("title") or "",
+                "url": attributes.get("href") or "",
+                "description": attributes.get("data-job-description") or "",
+                "parts": [],
+            }
+            self.div_depth = 0
+            self.part_depth = 0
+        if tag == "div" and self.job is not None:
+            self.div_depth += 1
+            if "jobListPart" in classes:
+                self.part_depth = self.div_depth
+                self.part = []
+
+    def handle_data(self, data: str) -> None:
+        if self.job is not None and self.part_depth:
+            self.part.append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "div" and self.job is not None:
+            if self.part_depth and self.div_depth == self.part_depth:
+                self.job["parts"].append(" ".join(" ".join(self.part).split()))
+                self.part_depth = 0
+                self.part = []
+            self.div_depth = max(0, self.div_depth - 1)
+        if tag == "a" and self.job is not None:
+            parts = self.job.pop("parts")
+            self.job["location"] = parts[1] if len(parts) > 1 else ""
+            self.job["category"] = parts[2] if len(parts) > 2 else ""
+            self.jobs.append(self.job)
+            self.job = None
+
+
+def fetch_knapp() -> list[dict[str, Any]]:
+    parser = KnappListingParser()
+    parser.feed(fetch_html("https://www.knapp.com/en/career/jobs/"))
+    jobs = []
+    for item in parser.jobs:
+        location = str(item.get("location") or "")
+        country = str(item.get("country") or "")
+        if country:
+            location = f"{location}, {country}"
+        jobs.append({
+            "title": item.get("title"),
+            "company": item.get("company") or "KNAPP",
+            "location": location,
+            "url": item.get("url"),
+            "description": "",
+            "posted_at": "",
+            "tags": item.get("category") or "",
+            "domain_employer": True,
+        })
+    return jobs
+
+
+def fetch_tgw() -> list[dict[str, Any]]:
+    parser = TgwListingParser()
+    parser.feed(fetch_html("https://www.tgw-group.com/en/career/jobs/"))
+    return [
+        {
+            "title": item.get("title"),
+            "company": "TGW Logistics",
+            "location": item.get("location") or "",
+            "url": item.get("url"),
+            "description": item.get("description") or "",
+            "posted_at": "",
+            "tags": item.get("category") or "",
+            "domain_employer": True,
+        }
+        for item in parser.jobs
+    ]
 
 
 def fetch_arbeitnow() -> list[dict[str, Any]]:
@@ -478,7 +690,8 @@ def normalize_source_jobs(
     for raw in raw_jobs:
         job = make_job(
             raw.get("title"), raw.get("company"), raw.get("location"), raw.get("url"),
-            raw.get("description"), raw.get("posted_at"), source, raw.get("tags", ""), now,
+            raw.get("description"), raw.get("posted_at"), source, raw.get("tags", ""),
+            domain_employer=raw.get("domain_employer") is True, now=now,
         )
         if job:
             normalized.append(job)
@@ -520,11 +733,21 @@ def merge_with_previous(
     for old_job in previous:
         key = identity(old_job)
         title = str(old_job.get("title") or "")
-        if key not in current_ids and is_relevant(title, ""):
-            merged.append({
+        tags = str(old_job.get("tags") or "")
+        domain_employer = str(old_job.get("domain_employer") or "").casefold() == "true"
+        if key not in current_ids and is_relevant(title, "", tags, domain_employer):
+            retained = {
                 str(field): str(value or "")
                 for field, value in old_job.items()
-            })
+            }
+            retained["status"] = "retained"
+            retained["last_seen"] = (
+                parse_date(old_job.get("last_seen"))
+                or parse_date(old_job.get("first_seen"))
+                or parse_date(old_job.get("posted_at"))
+                or ""
+            )
+            merged.append(retained)
             current_ids.add(key)
     return sorted(
         merged,
@@ -540,7 +763,14 @@ def remove_expired(jobs: list[dict[str, str]], today: date, max_age_days: int = 
     cutoff = today - timedelta(days=max_age_days)
     retained = []
     for job in jobs:
-        reference = parse_date(job.get("posted_at")) or parse_date(job.get("first_seen"))
+        if job.get("status") == "active":
+            retained.append(job)
+            continue
+        reference = (
+            parse_date(job.get("last_seen"))
+            or parse_date(job.get("first_seen"))
+            or parse_date(job.get("posted_at"))
+        )
         if reference and date.fromisoformat(reference) >= cutoff:
             retained.append(job)
     return retained
@@ -560,6 +790,12 @@ def build_stats(
     companies = {str(job.get("company") or "").casefold() for job in jobs}
     return {
         "total_jobs": len(jobs),
+        "active_jobs": sum(job.get("status", "active") == "active" for job in jobs),
+        "retained_jobs": sum(job.get("status") == "retained" for job in jobs),
+        "target_active_jobs": TARGET_ACTIVE_JOBS,
+        "active_job_shortfall": max(
+            0, TARGET_ACTIVE_JOBS - sum(job.get("status", "active") == "active" for job in jobs)
+        ),
         "unique_companies": len(companies),
         "last_updated": updated_at or today.isoformat(),
         "retention_days": MAX_AGE_DAYS,
@@ -581,14 +817,18 @@ def escape_cell(value: Any) -> str:
 
 
 def render_listings(jobs: list[dict[str, str]], updated_at: str | None = None) -> str:
+    active_count = sum(job.get("status", "active") == "active" for job in jobs)
+    retained_count = len(jobs) - active_count
     countries = [
         (country, sum(job["country"] == country for job in jobs))
         for country in COUNTRIES
     ]
-    opening_label = "opening" if len(jobs) == 1 else "openings"
+    opening_label = "active job" if active_count == 1 else "active jobs"
     lines: list[str] = [
-        f"**{len(jobs)} matching {opening_label}** · **Last scan:** {updated_at or 'date unavailable'} · "
-        "**Refresh:** every 8 hours (UTC) · **Retention:** 30 days",
+        f"**{active_count} {opening_label}** · **Target:** {TARGET_ACTIVE_JOBS} "
+        f"(**shortfall: {max(0, TARGET_ACTIVE_JOBS - active_count)}**) · "
+        f"**Retained:** {retained_count} · **Last scan:** {updated_at or 'date unavailable'} · "
+        "**Refresh:** every 8 hours (UTC)",
         "",
         "[All jobs JSON](data/jobs.json) · [Country/source statistics](data/stats.json)",
         "",
@@ -605,16 +845,17 @@ def render_listings(jobs: list[dict[str, str]], updated_at: str | None = None) -
             lines.extend(("_No matching openings in the latest scan._", ""))
             continue
         lines.extend((
-            "| Role | Company | Location | Posted |",
-            "| --- | --- | --- | --- |",
+            "| Role | Company | Location | Posted | Status |",
+            "| --- | --- | --- | --- | --- |",
         ))
         for job in country_jobs:
             title = escape_cell(job["title"])
             url = urllib.parse.quote(job["url"], safe=":/?#@!$&'*,;=+-%")
             posted = escape_cell(job.get("posted_at") or "Date not provided")
+            status = "Retained" if job.get("status") == "retained" else "Active"
             lines.append(
                 f"| [{title}]({url}) | {escape_cell(job['company'])} | "
-                f"{escape_cell(job['location'])} | {posted} |"
+                f"{escape_cell(job['location'])} | {posted} | {status} |"
             )
         lines.append("")
     return "\n".join(lines).strip()
@@ -643,6 +884,10 @@ def collect(config: dict[str, Any], today: date) -> tuple[list[dict[str, str]], 
     providers: list[tuple[str, Any]] = []
     if config.get("arbeitnow", True):
         providers.append(("Arbeitnow", fetch_arbeitnow))
+    if config.get("knapp", True):
+        providers.append(("KNAPP Careers", fetch_knapp))
+    if config.get("tgw", True):
+        providers.append(("TGW Careers", fetch_tgw))
     for key, label, fetcher in (
         ("softgarden_boards", "Softgarden", fetch_softgarden),
         ("greenhouse_boards", "Greenhouse", fetch_greenhouse),
