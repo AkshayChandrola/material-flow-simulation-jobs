@@ -1,5 +1,7 @@
 {
   "arbeitnow": true,
+  "knapp": true,
+  "tgw": true,
   "softgarden_boards": [
     "intralogistics-hoermann-gruppe"
   ],

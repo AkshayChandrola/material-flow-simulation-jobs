@@ -1,0 +1,28 @@
+{
+  "total_jobs": 67,
+  "active_jobs": 67,
+  "retained_jobs": 0,
+  "target_active_jobs": 50,
+  "active_job_shortfall": 0,
+  "unique_companies": 8,
+  "last_updated": "2026-12-08 11:24 UTC",
+  "retention_days": 30,
+  "country_counts": {
+    "Germany": 20,
+    "Austria": 32,
+    "Switzerland": 1,
+    "Netherlands": 6,
+    "Belgium": 0,
+    "Luxembourg": 0,
+    "France": 8,
+    "Poland": 0,
+    "Czechia": 0,
+    "Denmark": 0
+  },
+  "source_counts": {
+    "Arbeitnow": 1,
+    "KNAPP Careers": 13,
+    "Softgarden:intralogistics-hoermann-gruppe": 11,
+    "TGW Careers": 42
+  }
+}
