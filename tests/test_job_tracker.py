@@ -50,8 +50,6 @@ class RelevanceTests(unittest.TestCase):
             ("Warehouse Simulation Software Developer", "Experience with FlexSim", ""),
             ("Mechanical Engineer", "Design material flow simulations for intralogistics systems", ""),
             ("Projektingenieur Materialflusssimulation", "", ""),
-            ("Techniker AutoStore", "", ""),
-            ("Software Project Manager (Warehouse Management)", "", ""),
         )
         for title, description, tags in accepted:
             with self.subTest(title=title):
@@ -71,6 +69,8 @@ class RelevanceTests(unittest.TestCase):
             ("Full Stack Developer", "Build software for our intralogistics business", ""),
             ("Evaluation Engineer, Applied AI", "AI for manufacturing and production planning", ""),
             ("Mechanical Engineer", "Design machines for manufacturing and production simulations", ""),
+            ("Software Project Manager (Warehouse Management)", "", ""),
+            ("Techniker AutoStore", "", ""),
             ("Einkaufsleiter (m/w/d) Intralogistik", "", ""),
             ("Key Account Manager (m/w/d) - Intralogistik", "", ""),
             ("Initiativbewerbung", "Material flow simulation", ""),
@@ -79,12 +79,82 @@ class RelevanceTests(unittest.TestCase):
             with self.subTest(title=title):
                 self.assertFalse(job_tracker.is_relevant(title, description, tags))
 
+    def test_simulation_software_keywords_require_a_relevant_job_context(self):
+        tools = (
+            "Plant Simulation", "Tecnomatix", "AnyLogic", "FlexSim", "ExtendSim",
+            "Visual Components", "Simio", "Witness", "SimPy", "salabim",
+        )
+        for tool in tools:
+            with self.subTest(tool=tool):
+                score, reasons = job_tracker.profile_match_score(
+                    "Simulation Engineer",
+                    f"Model warehouse material flow with {tool} and discrete-event simulation.",
+                )
+                self.assertGreater(score, job_tracker.PROFILE_MATCH_THRESHOLD)
+                self.assertTrue(any("simulation software" in reason for reason in reasons))
+        self.assertFalse(job_tracker.is_relevant(
+            "ExtendSim Developer", "Build healthcare workflow software."
+        ))
+
+    def test_profile_filter_includes_adjacent_manufacturing_and_analytics_roles(self):
+        accepted = (
+            (
+                "Manufacturing Engineer",
+                "Production-line optimization using Python, PLC, and Lean methods.",
+            ),
+            (
+                "Systems Engineer",
+                "Build a digital twin for manufacturing operations using Python.",
+            ),
+            (
+                "Supply Chain Data Analyst",
+                "Improve warehouse operations with Python, SQL, and Power BI.",
+            ),
+        )
+        for title, description in accepted:
+            with self.subTest(title=title):
+                score, _ = job_tracker.profile_match_score(title, description)
+                self.assertGreater(score, job_tracker.PROFILE_MATCH_THRESHOLD)
+
+    def test_company_boilerplate_and_loosely_related_simulation_do_not_create_a_match(self):
+        examples = (
+            (
+                "Computer Vision Engineer",
+                "About Us: aerospace robotics. Work with simulation teams to deploy "
+                "models into production-ready environments.",
+            ),
+            (
+                "STEM Data Quality Analyst",
+                "We serve finance, manufacturing, defense, and healthcare. "
+                "Responsibilities: evaluate AI model data quality.",
+            ),
+            (
+                "Cybersecurity Solutions Engineer",
+                "Run email attack simulations and analyze software in production.",
+            ),
+            (
+                "Project Manager",
+                "Manage deployment projects for a warehouse automation company.",
+            ),
+        )
+        for title, description in examples:
+            with self.subTest(title=title):
+                score, _ = job_tracker.profile_match_score(title, description)
+                self.assertLessEqual(score, job_tracker.PROFILE_MATCH_THRESHOLD)
+        project_manager_score, _ = job_tracker.profile_match_score(
+            "Project Manager - Control Engineering",
+            "Lead control projects using PLCs for warehouse automation.",
+            "Project Management",
+            domain_employer=True,
+        )
+        self.assertLessEqual(project_manager_score, job_tracker.PROFILE_MATCH_THRESHOLD)
+
     def test_domain_employer_matches_technical_roles_but_rejects_unrelated_functions(self):
         self.assertTrue(job_tracker.is_relevant(
             "Advanced Controls Commissioning Engineer", "", "IT & Software",
             domain_employer=True,
         ))
-        self.assertTrue(job_tracker.is_relevant(
+        self.assertFalse(job_tracker.is_relevant(
             "Solution Engineer", "", "Engineering", domain_employer=True,
         ))
         self.assertTrue(job_tracker.is_relevant(
@@ -116,10 +186,24 @@ class JobLifecycleTests(unittest.TestCase):
         self.assertEqual(job["posted_at"], "2026-12-01")
         self.assertEqual(job["status"], "active")
         self.assertEqual(job["last_seen"], "2026-12-08")
+        self.assertGreater(job["match_score"], job_tracker.PROFILE_MATCH_THRESHOLD)
+        self.assertTrue(job["match_reasons"])
         self.assertIsNone(job_tracker.make_job(
             "Simulation Engineer", "Example", "Oslo, Norway", "https://jobs.example/other",
             "Discrete event simulation", None, "Example", now=date(2026, 12, 8),
         ))
+
+    def test_job_filter_uses_a_strict_greater_than_70_boundary(self):
+        job_args = (
+            "Manufacturing Engineer", "Example", "Berlin, Germany",
+            "https://jobs.example/role", "Manufacturing", None, "Example",
+        )
+        with patch.object(job_tracker, "profile_match_score", return_value=(70, ["fit evidence"])):
+            self.assertIsNone(job_tracker.make_job(*job_args, now=date(2026, 12, 8)))
+        with patch.object(job_tracker, "profile_match_score", return_value=(71, ["fit evidence"])):
+            job = job_tracker.make_job(*job_args, now=date(2026, 12, 8))
+        self.assertIsNotNone(job)
+        self.assertEqual(job["match_score"], 71)
 
     def test_deduplicates_and_preserves_first_seen(self):
         first = {
@@ -167,6 +251,32 @@ class JobLifecycleTests(unittest.TestCase):
         retained = next(job for job in result if job["url"] == "https://jobs.example/2")
         self.assertEqual(retained["status"], "retained")
         self.assertEqual(retained["last_seen"], "2026-12-03")
+
+    def test_retained_jobs_recalculate_score_and_reasons_after_match_rule_changes(self):
+        previous = [{
+            "title": "Intralogistics Planner",
+            "company": "Example",
+            "location": "Berlin",
+            "country": "Germany",
+            "url": "https://jobs.example/planner",
+            "first_seen": "2026-12-01",
+            "last_seen": "2026-12-07",
+            "posted_at": "2026-12-01",
+            "status": "active",
+            "source": "Example",
+            "tags": "",
+            "domain_employer": "false",
+            "match_score": 99,
+            "match_reasons": ["stale scoring explanation"],
+            "profile_match_version": job_tracker.PROFILE_MATCH_VERSION - 1,
+        }]
+        retained = job_tracker.merge_with_previous([], previous)[0]
+        self.assertEqual(retained["status"], "retained")
+        self.assertEqual(retained["match_score"], 75)
+        self.assertNotIn("stale scoring explanation", retained["match_reasons"])
+        self.assertEqual(
+            retained["profile_match_version"], job_tracker.PROFILE_MATCH_VERSION
+        )
 
     def test_removes_jobs_older_than_retention_window(self):
         jobs = [
@@ -224,8 +334,12 @@ class JobLifecycleTests(unittest.TestCase):
             "posted_at": "2026-12-01",
             "first_seen": "2026-12-02",
             "source": "Example",
+            "match_score": 82,
+            "match_reasons": ["Direct simulation domain"],
         }], "2026-12-08")
-        self.assertIn("**1 active job**", rendered)
+        self.assertIn("**1 active job above 70% profile fit**", rendered)
+        self.assertIn("82%", rendered)
+        self.assertIn("Direct simulation domain", rendered)
         self.assertIn("**Target:** 50 (**shortfall: 49**)", rendered)
         self.assertIn("**Last scan:** 2026-12-08", rendered)
         self.assertIn("[Germany (1)](#germany)", rendered)
@@ -249,6 +363,7 @@ class JobLifecycleTests(unittest.TestCase):
         self.assertEqual(stats["active_jobs"], 3)
         self.assertEqual(stats["retained_jobs"], 0)
         self.assertEqual(stats["target_active_jobs"], 50)
+        self.assertEqual(stats["profile_match_threshold"], 70)
         self.assertEqual(stats["active_job_shortfall"], 47)
         self.assertEqual(stats["unique_companies"], 2)
         self.assertEqual(stats["country_counts"]["Germany"], 2)
