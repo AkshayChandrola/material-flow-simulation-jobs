@@ -1,0 +1,21 @@
+{
+  "total_jobs": 1,
+  "unique_companies": 1,
+  "last_updated": "2026-12-08 10:43 UTC",
+  "retention_days": 30,
+  "country_counts": {
+    "Germany": 0,
+    "Austria": 0,
+    "Switzerland": 1,
+    "Netherlands": 0,
+    "Belgium": 0,
+    "Luxembourg": 0,
+    "France": 0,
+    "Poland": 0,
+    "Czechia": 0,
+    "Denmark": 0
+  },
+  "source_counts": {
+    "Arbeitnow": 1
+  }
+}

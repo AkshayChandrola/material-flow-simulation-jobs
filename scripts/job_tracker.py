@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CONFIG = ROOT / "job_sources.json"
 DEFAULT_README = ROOT / "README.md"
 DEFAULT_OUTPUT = ROOT / "data" / "jobs.json"
+DEFAULT_STATS = ROOT / "data" / "stats.json"
 MAX_AGE_DAYS = 30
 MAX_ARBEITNOW_PAGES = 10
 USER_AGENT = "material-flow-job-tracker/1.0 (+https://github.com/AkshayChandrola/material-flow-simulation-jobs)"
@@ -467,6 +468,29 @@ def deduplicate(jobs: list[dict[str, str]], previous: list[dict[str, Any]] | Non
     return sorted(unique.values(), key=lambda item: (item.get("posted_at") or item["first_seen"], item["title"].casefold()), reverse=True)
 
 
+def merge_with_previous(
+    current: list[dict[str, str]], previous: list[dict[str, Any]]
+) -> list[dict[str, str]]:
+    merged = deduplicate(current, previous)
+    current_ids = {identity(job) for job in merged}
+    for old_job in previous:
+        key = identity(old_job)
+        if key not in current_ids:
+            merged.append({
+                str(field): str(value or "")
+                for field, value in old_job.items()
+            })
+            current_ids.add(key)
+    return sorted(
+        merged,
+        key=lambda item: (
+            item.get("posted_at") or item.get("first_seen") or "",
+            item.get("title", "").casefold(),
+        ),
+        reverse=True,
+    )
+
+
 def remove_expired(jobs: list[dict[str, str]], today: date, max_age_days: int = MAX_AGE_DAYS) -> list[dict[str, str]]:
     cutoff = today - timedelta(days=max_age_days)
     retained = []
@@ -475,6 +499,28 @@ def remove_expired(jobs: list[dict[str, str]], today: date, max_age_days: int = 
         if reference and date.fromisoformat(reference) >= cutoff:
             retained.append(job)
     return retained
+
+
+def build_stats(
+    jobs: list[dict[str, str]], today: date, updated_at: str | None = None
+) -> dict[str, Any]:
+    country_counts = {
+        country: sum(job.get("country") == country for job in jobs)
+        for country in COUNTRIES
+    }
+    source_counts: dict[str, int] = {}
+    for job in jobs:
+        source = job.get("source") or "Unknown"
+        source_counts[source] = source_counts.get(source, 0) + 1
+    companies = {str(job.get("company") or "").casefold() for job in jobs}
+    return {
+        "total_jobs": len(jobs),
+        "unique_companies": len(companies),
+        "last_updated": updated_at or today.isoformat(),
+        "retention_days": MAX_AGE_DAYS,
+        "country_counts": country_counts,
+        "source_counts": dict(sorted(source_counts.items())),
+    }
 
 
 def escape_cell(value: Any) -> str:
@@ -490,19 +536,16 @@ def escape_cell(value: Any) -> str:
 
 
 def render_listings(jobs: list[dict[str, str]], updated_at: str | None = None) -> str:
-    if not jobs:
-        return "No matching openings were found in the latest refresh."
     countries = [
         (country, sum(job["country"] == country for job in jobs))
         for country in COUNTRIES
-        if any(job["country"] == country for job in jobs)
     ]
     opening_label = "opening" if len(jobs) == 1 else "openings"
     lines: list[str] = [
         f"**{len(jobs)} matching {opening_label}** · **Last scan:** {updated_at or 'date unavailable'} · "
         "**Refresh:** every 8 hours (UTC) · **Retention:** 30 days",
         "",
-        "[View all results as JSON](data/jobs.json)",
+        "[All jobs JSON](data/jobs.json) · [Country/source statistics](data/stats.json)",
         "",
         "Browse by country: " + " · ".join(
             f"[{country} ({count})](#{country.casefold()})"
@@ -512,11 +555,11 @@ def render_listings(jobs: list[dict[str, str]], updated_at: str | None = None) -
     ]
     for country in COUNTRIES:
         country_jobs = [job for job in jobs if job["country"] == country]
+        lines.extend((f"### {country}", ""))
         if not country_jobs:
+            lines.extend(("_No matching openings in the latest scan._", ""))
             continue
         lines.extend((
-            f"### {country}",
-            "",
             "| Role | Company | Location | Posted |",
             "| --- | --- | --- | --- |",
         ))
@@ -589,19 +632,27 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--readme", type=Path, default=DEFAULT_README)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument("--stats", type=Path, default=DEFAULT_STATS)
     args = parser.parse_args(argv)
     try:
         config = json.loads(args.config.read_text(encoding="utf-8"))
         if not isinstance(config, dict):
             raise ValueError("Source config must be a JSON object")
-        today = datetime.now(timezone.utc).date()
+        scan_time = datetime.now(timezone.utc)
+        today = scan_time.date()
+        updated_at = scan_time.strftime("%Y-%m-%d %H:%M UTC")
         collected, errors = collect(config, today)
         previous = load_previous(args.output)
-        jobs = remove_expired(deduplicate(collected, previous), today)
-        update_readme(args.readme, jobs, today.isoformat())
+        jobs = remove_expired(merge_with_previous(collected, previous), today)
+        update_readme(args.readme, jobs, updated_at)
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(
-            json.dumps({"updated_at": today.isoformat(), "job_count": len(jobs), "jobs": jobs}, indent=2, ensure_ascii=False) + "\n",
+            json.dumps({"updated_at": updated_at, "job_count": len(jobs), "jobs": jobs}, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+        args.stats.parent.mkdir(parents=True, exist_ok=True)
+        args.stats.write_text(
+            json.dumps(build_stats(jobs, today, updated_at), indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
         )
         print(f"Published {len(jobs)} matching jobs from {len(collected)} fetched listings.")

@@ -97,6 +97,32 @@ class JobLifecycleTests(unittest.TestCase):
         self.assertEqual(result[0]["source"], "two")
         self.assertEqual(result[0]["first_seen"], "2026-11-30")
 
+    def test_merge_keeps_unseen_previous_jobs_and_refreshes_matching_jobs(self):
+        previous = [
+            {
+                "title": "Old role title", "company": "A", "location": "Berlin",
+                "country": "Germany", "url": "https://jobs.example/1",
+                "posted_at": "2026-12-01", "first_seen": "2026-12-02", "source": "Old",
+            },
+            {
+                "title": "Intralogistics Planner", "company": "B", "location": "Paris",
+                "country": "France", "url": "https://jobs.example/2",
+                "posted_at": "2026-12-03", "first_seen": "2026-12-03", "source": "Previous",
+            },
+        ]
+        current = [{
+            "title": "Updated role title", "company": "A", "location": "Berlin, Germany",
+            "country": "Germany", "url": "https://jobs.example/1",
+            "posted_at": "2026-12-01", "first_seen": "2026-12-08", "source": "Current",
+        }]
+        result = job_tracker.merge_with_previous(current, previous)
+        self.assertEqual(len(result), 2)
+        updated = next(job for job in result if job["url"] == "https://jobs.example/1")
+        self.assertEqual(updated["title"], "Updated role title")
+        self.assertEqual(updated["source"], "Current")
+        self.assertEqual(updated["first_seen"], "2026-12-02")
+        self.assertIn("https://jobs.example/2", {job["url"] for job in result})
+
     def test_removes_jobs_older_than_retention_window(self):
         jobs = [
             {"posted_at": "2026-11-08", "first_seen": "2026-11-08"},
@@ -148,6 +174,28 @@ class JobLifecycleTests(unittest.TestCase):
         self.assertIn("**1 matching opening**", rendered)
         self.assertIn("**Last scan:** 2026-12-08", rendered)
         self.assertIn("[Germany (1)](#germany)", rendered)
+
+    def test_dashboard_and_stats_include_empty_target_countries(self):
+        rendered = job_tracker.render_listings([], "2026-12-08")
+        for country in job_tracker.COUNTRIES:
+            with self.subTest(country=country):
+                self.assertIn(f"### {country}", rendered)
+                self.assertIn(f"[{country} (0)](#{country.casefold()})", rendered)
+        self.assertIn("_No matching openings in the latest scan._", rendered)
+
+    def test_stats_count_jobs_by_country_and_source(self):
+        jobs = [
+            {"country": "Germany", "source": "Workable:exotec", "company": "Example"},
+            {"country": "Germany", "source": "Workable:exotec", "company": "Example"},
+            {"country": "France", "source": "Arbeitnow", "company": "Another"},
+        ]
+        stats = job_tracker.build_stats(jobs, date(2026, 12, 8), "2026-12-08 10:00 UTC")
+        self.assertEqual(stats["total_jobs"], 3)
+        self.assertEqual(stats["unique_companies"], 2)
+        self.assertEqual(stats["country_counts"]["Germany"], 2)
+        self.assertEqual(stats["country_counts"]["Denmark"], 0)
+        self.assertEqual(stats["source_counts"]["Workable:exotec"], 2)
+        self.assertEqual(stats["last_updated"], "2026-12-08 10:00 UTC")
 
     def test_softgarden_feed_normalizes_public_jobpostings(self):
         payload = {
