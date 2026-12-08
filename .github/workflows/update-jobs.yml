@@ -1,0 +1,35 @@
+name: Update material flow job listings
+
+on:
+  schedule:
+    - cron: "0 */8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Refresh job listings
+        run: python scripts/job_tracker.py
+      - name: Commit refreshed listings
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/jobs.json
+          if git diff --cached --quiet; then
+            echo "Job listings are unchanged."
+          else
+            git commit -m "Update material flow job listings"
+            git push
+          fi
