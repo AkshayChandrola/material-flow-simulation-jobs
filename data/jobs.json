@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-12-08 11:43 UTC",
-  "job_count": 26,
+  "updated_at": "2026-12-08 11:45 UTC",
+  "job_count": 33,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
+    {
+      "title": "Projektingenieur (w/m/d)",
+      "company": "HÖRMANN Rawema Engineering & Consulting GmbH",
+      "location": "Chemnitz, Sachsen, Deutschland",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/64662449/Projektingenieur-w-m-d-",
+      "posted_at": "2026-11-12",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 98,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: simulation software, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
     {
       "title": "Robotics Software Engineer (3D Bin-Packing & Optimization)",
       "company": "mujininc",
@@ -21,6 +42,27 @@
       "match_reasons": [
         "Engineering specialty stated in the job title",
         "Profile skills: automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Projektingenieur, Materialflusssimulation (w/m/d)",
+      "company": "HÖRMANN Rawema Engineering & Consulting GmbH",
+      "location": "Chemnitz, Sachsen, Deutschland",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/67390976/Projektingenieur,-Materialflusssimulation-w-m-d-",
+      "posted_at": "2026-11-14",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 90,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: simulation software",
         "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
@@ -265,13 +307,34 @@
       "posted_at": "2026-11-16",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "status": "retained",
+      "status": "active",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
       "tags": "",
       "domain_employer": "false",
       "match_score": 87,
       "match_reasons": [
-        "Engineering specialty stated in the job title",
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Application Engineer (m/w/d)",
+      "company": "HÖRMANN Intralogistics Solutions Ges.m.b.H",
+      "location": "Frohnleiten, Steiermark, Österreich",
+      "country": "Austria",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/66668088/Application-Engineer-m-w-d-",
+      "posted_at": "2026-11-11",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
         "Profile skills: automation or controls",
         "Role title matches the profile's engineering specialties"
       ],
@@ -286,13 +349,13 @@
       "posted_at": "2026-10-19",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "status": "retained",
+      "status": "active",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
       "tags": "",
       "domain_employer": "false",
       "match_score": 87,
       "match_reasons": [
-        "Engineering specialty stated in the job title",
+        "Material-flow or intralogistics evidence",
         "Profile skills: automation or controls",
         "Role title matches the profile's engineering specialties"
       ],
@@ -358,6 +421,72 @@
         "Engineering specialty stated in the job title",
         "Profile skills: automation or controls",
         "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Werkstudent Fabrikplanung und Dual Studierende (w/m/d)",
+      "company": "HÖRMANN Rawema Engineering & Consulting GmbH",
+      "location": "Chemnitz, Sachsen, Deutschland",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/64675944/Werkstudent-Fabrikplanung-und-Dual-Studierende-w-m-d-",
+      "posted_at": "2026-11-12",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 85,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: simulation software, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties",
+        "Reduced fit for student or trainee-level role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Werkstudent (w/m/d) Fabrikplanung und Dual Studierende - Schwerpunkt Materialrecycling",
+      "company": "HÖRMANN Rawema Engineering & Consulting GmbH",
+      "location": "Chemnitz, Sachsen, Deutschland",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/64675514/Werkstudent-w-m-d-Fabrikplanung-und-Dual-Studierende---Schwerpunkt-Materialrecycling",
+      "posted_at": "2026-11-12",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 85,
+      "match_reasons": [
+        "Simulation role/software with relevant industrial context",
+        "Profile skills: simulation software, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties",
+        "Reduced fit for student or trainee-level role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Werkstudent Fabrikplanung und Dual Studierende (w/m/d)",
+      "company": "HÖRMANN Rawema Engineering & Consulting GmbH",
+      "location": "Chemnitz, Sachsen, Deutschland",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/67215805/Werkstudent-Fabrikplanung-und-Dual-Studierende-w-m-d-",
+      "posted_at": "2026-11-04",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 85,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: simulation software, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties",
+        "Reduced fit for student or trainee-level role"
       ],
       "profile_match_version": 4
     },
@@ -483,26 +612,6 @@
       "profile_match_version": 4
     },
     {
-      "title": "Projektingenieur, Materialflusssimulation (w/m/d)",
-      "company": "HÖRMANN Rawema Engineering & Consulting GmbH",
-      "location": "Chemnitz, Sachsen, Deutschland",
-      "country": "Germany",
-      "url": "https://karriere.hoermann-gruppe.com/jobs/67390976/Projektingenieur,-Materialflusssimulation-w-m-d-",
-      "posted_at": "2026-11-14",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "status": "retained",
-      "source": "Softgarden:intralogistics-hoermann-gruppe",
-      "tags": "",
-      "domain_employer": "false",
-      "match_score": 75,
-      "match_reasons": [
-        "Material-flow or intralogistics evidence",
-        "Role title matches the profile's engineering specialties"
-      ],
-      "profile_match_version": 4
-    },
-    {
       "title": "Software Project Manager (Warehouse Management)",
       "company": "SwissPeak Partners GmbH",
       "location": "Zurich, Zürich, Switzerland",
@@ -524,6 +633,27 @@
       "profile_match_version": 4
     },
     {
+      "title": "Techniker AutoStore® (m/w/d)",
+      "company": "HÖRMANN Intralogistics Solutions GmbH",
+      "location": "Deutschland",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/62383619/Techniker-AutoStore%C2%AE-m-w-d-",
+      "posted_at": "2026-11-23",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 74,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Techniker (m/w/d) für Autostore & Materialflusssysteme",
       "company": "HÖRMANN Industries GmbH",
       "location": "Würzburg, Bayern, Deutschland",
@@ -532,7 +662,28 @@
       "posted_at": "2026-11-16",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "status": "retained",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 74,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Maintenance Technician (m/f/d) – Autostore Grid & Controls",
+      "company": "HÖRMANN Industries GmbH",
+      "location": "Frankfurt am Main, Hessen, Deutschland",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/68757185/Maintenance-Technician-m-f-d-%E2%80%93-Autostore-Grid-Controls",
+      "posted_at": "2026-11-16",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
       "tags": "",
       "domain_employer": "false",
