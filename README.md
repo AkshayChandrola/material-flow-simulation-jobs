@@ -2,6 +2,8 @@
 
 A regularly refreshed tracker for roles scoring **above 70% profile fit**, with a preference for material-flow simulation, logistics, and intralogistics. Related manufacturing, systems engineering, production planning, automation, digital-twin, and industrial analytics roles are also included when their listed skills match. Jobs are limited to Germany and its neighboring countries: Austria, Switzerland, the Netherlands, Belgium, Luxembourg, France, Poland, Czechia, and Denmark. This repository's README is the live dashboard; active jobs are grouped by country with direct application links and match evidence.
 
+For employers to approach when the feeds do not show a matching vacancy, see the [size-ordered material-flow company directory](COMPANY_TARGETS.md).
+
 The collector uses public job-board feeds and official career listings from Arbeitnow, HÖRMANN Intralogistics, KNAPP, TGW Logistics, Mujin, and Exotec, plus optional Greenhouse and Ashby APIs. It does not scrape LinkedIn, Indeed, or other sites that prohibit automated access. Active postings are kept while the employer's source lists them; postings that disappear are retained for up to 30 days and clearly marked. The dashboard targets 50 active profile matches but shows the actual count when source coverage or job availability is lower; it never lowers the >70% threshold to fill the target. Listings are snapshots of public job-board data; apply through the employer's original posting.
 
 ## Live job dashboard
