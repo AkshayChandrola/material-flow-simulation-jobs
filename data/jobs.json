@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 11:23 UTC",
-  "job_count": 64,
+  "updated_at": "2026-12-08 11:24 UTC",
+  "job_count": 67,
   "jobs": [
     {
       "title": "Technicien Support de maintenance industrielle",
@@ -794,9 +794,11 @@
       "url": "https://karriere.hoermann-gruppe.com/jobs/62383619/Techniker-AutoStore%C2%AE-m-w-d-",
       "posted_at": "2026-11-23",
       "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
-      "status": "retained",
-      "last_seen": "2026-12-08"
+      "tags": "",
+      "domain_employer": "false"
     },
     {
       "title": "Techniker (m/w/d) für Autostore & Materialflusssysteme",
@@ -806,9 +808,11 @@
       "url": "https://karriere.hoermann-gruppe.com/jobs/68754065/Techniker-m-w-d-f%C3%BCr-Autostore-Materialflusssysteme",
       "posted_at": "2026-11-16",
       "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
-      "status": "retained",
-      "last_seen": "2026-12-08"
+      "tags": "",
+      "domain_employer": "false"
     },
     {
       "title": "Maintenance Technician (m/f/d) – Autostore Grid & Controls",
@@ -818,9 +822,11 @@
       "url": "https://karriere.hoermann-gruppe.com/jobs/68757185/Maintenance-Technician-m-f-d-%E2%80%93-Autostore-Grid-Controls",
       "posted_at": "2026-11-16",
       "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
-      "status": "retained",
-      "last_seen": "2026-12-08"
+      "tags": "",
+      "domain_employer": "false"
     },
     {
       "title": "Field Service Engineer (m/f/d) – Autostore Material Handling",
@@ -830,9 +836,11 @@
       "url": "https://karriere.hoermann-gruppe.com/jobs/68757115/Field-Service-Engineer-m-f-d-%E2%80%93-Autostore-Material-Handling",
       "posted_at": "2026-11-16",
       "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
-      "status": "retained",
-      "last_seen": "2026-12-08"
+      "tags": "",
+      "domain_employer": "false"
     },
     {
       "title": "Projektingenieur, Materialflusssimulation (w/m/d)",
@@ -842,9 +850,11 @@
       "url": "https://karriere.hoermann-gruppe.com/jobs/67390976/Projektingenieur,-Materialflusssimulation-w-m-d-",
       "posted_at": "2026-11-14",
       "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
-      "status": "retained",
-      "last_seen": "2026-12-08"
+      "tags": "",
+      "domain_employer": "false"
     },
     {
       "title": "Werkstudent Fabrikplanung und Dual Studierende (w/m/d)",
@@ -854,9 +864,11 @@
       "url": "https://karriere.hoermann-gruppe.com/jobs/64675944/Werkstudent-Fabrikplanung-und-Dual-Studierende-w-m-d-",
       "posted_at": "2026-11-12",
       "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
-      "status": "retained",
-      "last_seen": "2026-12-08"
+      "tags": "",
+      "domain_employer": "false"
     },
     {
       "title": "Werkstudent (w/m/d) Fabrikplanung und Dual Studierende - Schwerpunkt Materialrecycling",
@@ -866,9 +878,11 @@
       "url": "https://karriere.hoermann-gruppe.com/jobs/64675514/Werkstudent-w-m-d-Fabrikplanung-und-Dual-Studierende---Schwerpunkt-Materialrecycling",
       "posted_at": "2026-11-12",
       "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
-      "status": "retained",
-      "last_seen": "2026-12-08"
+      "tags": "",
+      "domain_employer": "false"
     },
     {
       "title": "Technische Planer - Anlagenversorgung/Prozessnahe Infrastruktur (w/m/d)",
@@ -878,9 +892,53 @@
       "url": "https://karriere.hoermann-gruppe.com/jobs/64676279/Technische-Planer---Anlagenversorgung-Prozessnahe-Infrastruktur-w-m-d-",
       "posted_at": "2026-11-12",
       "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
-      "status": "retained",
-      "last_seen": "2026-12-08"
+      "tags": "",
+      "domain_employer": "false"
+    },
+    {
+      "title": "Projektingenieur (w/m/d)",
+      "company": "HÖRMANN Rawema Engineering & Consulting GmbH",
+      "location": "Chemnitz, Sachsen, Deutschland",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/64662449/Projektingenieur-w-m-d-",
+      "posted_at": "2026-11-12",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false"
+    },
+    {
+      "title": "Werkstudent Fabrikplanung und Dual Studierende (w/m/d)",
+      "company": "HÖRMANN Rawema Engineering & Consulting GmbH",
+      "location": "Chemnitz, Sachsen, Deutschland",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/67215805/Werkstudent-Fabrikplanung-und-Dual-Studierende-w-m-d-",
+      "posted_at": "2026-11-04",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false"
+    },
+    {
+      "title": "Field Service Engineer (m/f/d) – Autostore Logistics",
+      "company": "HÖRMANN Industries GmbH",
+      "location": "Schwabach, Bayern, Deutschland",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/68186026/Field-Service-Engineer-m-f-d-%E2%80%93-Autostore-Logistics",
+      "posted_at": "2026-10-19",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false"
     }
   ]
 }

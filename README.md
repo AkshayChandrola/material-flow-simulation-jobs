@@ -7,11 +7,11 @@ The collector uses public job-board feeds and official career listings from Arbe
 ## Live job dashboard
 
 <!-- jobs:start -->
-**56 active jobs** · **Target:** 50 (**shortfall: 0**) · **Retained:** 8 · **Last scan:** 2026-12-08 11:23 UTC · **Refresh:** every 8 hours (UTC)
+**67 active jobs** · **Target:** 50 (**shortfall: 0**) · **Retained:** 0 · **Last scan:** 2026-12-08 11:24 UTC · **Refresh:** every 8 hours (UTC)
 
 [All jobs JSON](data/jobs.json) · [Country/source statistics](data/stats.json)
 
-Browse by country: [Germany (17)](#germany) · [Austria (32)](#austria) · [Switzerland (1)](#switzerland) · [Netherlands (6)](#netherlands) · [Belgium (0)](#belgium) · [Luxembourg (0)](#luxembourg) · [France (8)](#france) · [Poland (0)](#poland) · [Czechia (0)](#czechia) · [Denmark (0)](#denmark)
+Browse by country: [Germany (20)](#germany) · [Austria (32)](#austria) · [Switzerland (1)](#switzerland) · [Netherlands (6)](#netherlands) · [Belgium (0)](#belgium) · [Luxembourg (0)](#luxembourg) · [France (8)](#france) · [Poland (0)](#poland) · [Czechia (0)](#czechia) · [Denmark (0)](#denmark)
 
 ### Germany
 
@@ -26,14 +26,17 @@ Browse by country: [Germany (17)](#germany) · [Austria (32)](#austria) · [Swit
 | [Installation Specialist - steel construction & shelf assembly](https://www.tgw-group.com/en/career/jobs/detail/installation-specialist-steel-construction-shelf-assembly-612) | TGW Logistics | Rohrdorf, Germany &#124; Wels, Austria | Date not provided | Active |
 | [Installation Specialist - Mechanical Engineering / Automation Technology](https://www.tgw-group.com/en/career/jobs/detail/installation-specialist-mechanical-engineering-automation-technology-576) | TGW Logistics | Rohrdorf, Germany &#124; Wels, Austria | Date not provided | Active |
 | [Field Service Engineer Controls](https://www.tgw-group.com/en/career/jobs/detail/field-service-engineer-controls-727) | TGW Logistics | Langen, Germany | Date not provided | Active |
-| [Techniker AutoStore® (m/w/d)](https://karriere.hoermann-gruppe.com/jobs/62383619/Techniker-AutoStore%C2%AE-m-w-d-) | HÖRMANN Intralogistics Solutions GmbH | Deutschland | 2026-11-23 | Retained |
-| [Techniker (m/w/d) für Autostore & Materialflusssysteme](https://karriere.hoermann-gruppe.com/jobs/68754065/Techniker-m-w-d-f%C3%BCr-Autostore-Materialflusssysteme) | HÖRMANN Industries GmbH | Würzburg, Bayern, Deutschland | 2026-11-16 | Retained |
-| [Maintenance Technician (m/f/d) – Autostore Grid & Controls](https://karriere.hoermann-gruppe.com/jobs/68757185/Maintenance-Technician-m-f-d-%E2%80%93-Autostore-Grid-Controls) | HÖRMANN Industries GmbH | Frankfurt am Main, Hessen, Deutschland | 2026-11-16 | Retained |
-| [Field Service Engineer (m/f/d) – Autostore Material Handling](https://karriere.hoermann-gruppe.com/jobs/68757115/Field-Service-Engineer-m-f-d-%E2%80%93-Autostore-Material-Handling) | HÖRMANN Industries GmbH | Kassel, Hessen, Deutschland | 2026-11-16 | Retained |
-| [Projektingenieur, Materialflusssimulation (w/m/d)](https://karriere.hoermann-gruppe.com/jobs/67390976/Projektingenieur,-Materialflusssimulation-w-m-d-) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-14 | Retained |
-| [Werkstudent Fabrikplanung und Dual Studierende (w/m/d)](https://karriere.hoermann-gruppe.com/jobs/64675944/Werkstudent-Fabrikplanung-und-Dual-Studierende-w-m-d-) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-12 | Retained |
-| [Werkstudent (w/m/d) Fabrikplanung und Dual Studierende - Schwerpunkt Materialrecycling](https://karriere.hoermann-gruppe.com/jobs/64675514/Werkstudent-w-m-d-Fabrikplanung-und-Dual-Studierende---Schwerpunkt-Materialrecycling) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-12 | Retained |
-| [Technische Planer - Anlagenversorgung/Prozessnahe Infrastruktur (w/m/d)](https://karriere.hoermann-gruppe.com/jobs/64676279/Technische-Planer---Anlagenversorgung-Prozessnahe-Infrastruktur-w-m-d-) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-12 | Retained |
+| [Techniker AutoStore® (m/w/d)](https://karriere.hoermann-gruppe.com/jobs/62383619/Techniker-AutoStore%C2%AE-m-w-d-) | HÖRMANN Intralogistics Solutions GmbH | Deutschland | 2026-11-23 | Active |
+| [Techniker (m/w/d) für Autostore & Materialflusssysteme](https://karriere.hoermann-gruppe.com/jobs/68754065/Techniker-m-w-d-f%C3%BCr-Autostore-Materialflusssysteme) | HÖRMANN Industries GmbH | Würzburg, Bayern, Deutschland | 2026-11-16 | Active |
+| [Maintenance Technician (m/f/d) – Autostore Grid & Controls](https://karriere.hoermann-gruppe.com/jobs/68757185/Maintenance-Technician-m-f-d-%E2%80%93-Autostore-Grid-Controls) | HÖRMANN Industries GmbH | Frankfurt am Main, Hessen, Deutschland | 2026-11-16 | Active |
+| [Field Service Engineer (m/f/d) – Autostore Material Handling](https://karriere.hoermann-gruppe.com/jobs/68757115/Field-Service-Engineer-m-f-d-%E2%80%93-Autostore-Material-Handling) | HÖRMANN Industries GmbH | Kassel, Hessen, Deutschland | 2026-11-16 | Active |
+| [Projektingenieur, Materialflusssimulation (w/m/d)](https://karriere.hoermann-gruppe.com/jobs/67390976/Projektingenieur,-Materialflusssimulation-w-m-d-) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-14 | Active |
+| [Werkstudent Fabrikplanung und Dual Studierende (w/m/d)](https://karriere.hoermann-gruppe.com/jobs/64675944/Werkstudent-Fabrikplanung-und-Dual-Studierende-w-m-d-) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-12 | Active |
+| [Werkstudent (w/m/d) Fabrikplanung und Dual Studierende - Schwerpunkt Materialrecycling](https://karriere.hoermann-gruppe.com/jobs/64675514/Werkstudent-w-m-d-Fabrikplanung-und-Dual-Studierende---Schwerpunkt-Materialrecycling) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-12 | Active |
+| [Technische Planer - Anlagenversorgung/Prozessnahe Infrastruktur (w/m/d)](https://karriere.hoermann-gruppe.com/jobs/64676279/Technische-Planer---Anlagenversorgung-Prozessnahe-Infrastruktur-w-m-d-) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-12 | Active |
+| [Projektingenieur (w/m/d)](https://karriere.hoermann-gruppe.com/jobs/64662449/Projektingenieur-w-m-d-) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-12 | Active |
+| [Werkstudent Fabrikplanung und Dual Studierende (w/m/d)](https://karriere.hoermann-gruppe.com/jobs/67215805/Werkstudent-Fabrikplanung-und-Dual-Studierende-w-m-d-) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-04 | Active |
+| [Field Service Engineer (m/f/d) – Autostore Logistics](https://karriere.hoermann-gruppe.com/jobs/68186026/Field-Service-Engineer-m-f-d-%E2%80%93-Autostore-Logistics) | HÖRMANN Industries GmbH | Schwabach, Bayern, Deutschland | 2026-10-19 | Active |
 
 ### Austria
 
