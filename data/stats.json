@@ -1,11 +1,11 @@
 {
-  "total_jobs": 1,
-  "unique_companies": 1,
-  "last_updated": "2026-12-08 10:43 UTC",
+  "total_jobs": 33,
+  "unique_companies": 5,
+  "last_updated": "2026-12-08 10:44 UTC",
   "retention_days": 30,
   "country_counts": {
-    "Germany": 0,
-    "Austria": 0,
+    "Germany": 26,
+    "Austria": 6,
     "Switzerland": 1,
     "Netherlands": 0,
     "Belgium": 0,
@@ -16,6 +16,7 @@
     "Denmark": 0
   },
   "source_counts": {
-    "Arbeitnow": 1
+    "Arbeitnow": 1,
+    "Softgarden:intralogistics-hoermann-gruppe": 32
   }
 }
