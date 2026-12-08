@@ -7,11 +7,11 @@ The collector uses Arbeitnow's public job-board API, verified HÖRMANN Intralogi
 ## Live job dashboard
 
 <!-- jobs:start -->
-**9 matching openings** · **Last scan:** 2026-12-08 10:48 UTC · **Refresh:** every 8 hours (UTC) · **Retention:** 30 days
+**10 matching openings** · **Last scan:** 2026-12-08 10:49 UTC · **Refresh:** every 8 hours (UTC) · **Retention:** 30 days
 
 [All jobs JSON](data/jobs.json) · [Country/source statistics](data/stats.json)
 
-Browse by country: [Germany (8)](#germany) · [Austria (0)](#austria) · [Switzerland (1)](#switzerland) · [Netherlands (0)](#netherlands) · [Belgium (0)](#belgium) · [Luxembourg (0)](#luxembourg) · [France (0)](#france) · [Poland (0)](#poland) · [Czechia (0)](#czechia) · [Denmark (0)](#denmark)
+Browse by country: [Germany (9)](#germany) · [Austria (0)](#austria) · [Switzerland (1)](#switzerland) · [Netherlands (0)](#netherlands) · [Belgium (0)](#belgium) · [Luxembourg (0)](#luxembourg) · [France (0)](#france) · [Poland (0)](#poland) · [Czechia (0)](#czechia) · [Denmark (0)](#denmark)
 
 ### Germany
 
@@ -25,6 +25,7 @@ Browse by country: [Germany (8)](#germany) · [Austria (0)](#austria) · [Switze
 | [Werkstudent Fabrikplanung und Dual Studierende (w/m/d)](https://karriere.hoermann-gruppe.com/jobs/64675944/Werkstudent-Fabrikplanung-und-Dual-Studierende-w-m-d-) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-12 |
 | [Werkstudent (w/m/d) Fabrikplanung und Dual Studierende - Schwerpunkt Materialrecycling](https://karriere.hoermann-gruppe.com/jobs/64675514/Werkstudent-w-m-d-Fabrikplanung-und-Dual-Studierende---Schwerpunkt-Materialrecycling) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-12 |
 | [Technische Planer - Anlagenversorgung/Prozessnahe Infrastruktur (w/m/d)](https://karriere.hoermann-gruppe.com/jobs/64676279/Technische-Planer---Anlagenversorgung-Prozessnahe-Infrastruktur-w-m-d-) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-12 |
+| [Projektingenieur (w/m/d)](https://karriere.hoermann-gruppe.com/jobs/64662449/Projektingenieur-w-m-d-) | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-12 |
 
 ### Austria
 

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 10:48 UTC",
-  "job_count": 9,
+  "updated_at": "2026-12-08 10:49 UTC",
+  "job_count": 10,
   "jobs": [
     {
       "title": "Software Project Manager (Warehouse Management)",
@@ -88,6 +88,16 @@
       "location": "Chemnitz, Sachsen, Deutschland",
       "country": "Germany",
       "url": "https://karriere.hoermann-gruppe.com/jobs/64676279/Technische-Planer---Anlagenversorgung-Prozessnahe-Infrastruktur-w-m-d-",
+      "posted_at": "2026-11-12",
+      "first_seen": "2026-12-08",
+      "source": "Softgarden:intralogistics-hoermann-gruppe"
+    },
+    {
+      "title": "Projektingenieur (w/m/d)",
+      "company": "HÖRMANN Rawema Engineering & Consulting GmbH",
+      "location": "Chemnitz, Sachsen, Deutschland",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/64662449/Projektingenieur-w-m-d-",
       "posted_at": "2026-11-12",
       "first_seen": "2026-12-08",
       "source": "Softgarden:intralogistics-hoermann-gruppe"
