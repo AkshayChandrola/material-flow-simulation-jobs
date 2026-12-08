@@ -7,7 +7,7 @@ The collector uses Arbeitnow's public job-board API, verified HÖRMANN Intralogi
 ## Live job dashboard
 
 <!-- jobs:start -->
-**10 matching openings** · **Last scan:** 2026-12-08 10:49 UTC · **Refresh:** every 8 hours (UTC) · **Retention:** 30 days
+**10 matching openings** · **Last scan:** 2026-12-08 10:50 UTC · **Refresh:** every 8 hours (UTC) · **Retention:** 30 days
 
 [All jobs JSON](data/jobs.json) · [Country/source statistics](data/stats.json)
 
