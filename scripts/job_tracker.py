@@ -24,6 +24,8 @@ DEFAULT_OUTPUT = ROOT / "data" / "jobs.json"
 DEFAULT_STATS = ROOT / "data" / "stats.json"
 MAX_AGE_DAYS = 30
 TARGET_ACTIVE_JOBS = 50
+PROFILE_MATCH_THRESHOLD = 70
+PROFILE_MATCH_VERSION = 4
 MAX_ARBEITNOW_PAGES = 10
 USER_AGENT = "material-flow-job-tracker/1.0 (+https://github.com/AkshayChandrola/material-flow-simulation-jobs)"
 
@@ -77,19 +79,11 @@ MATERIAL_TERMS = re.compile(
 )
 SIMULATION_TERMS = re.compile(
     r"\bsimulations?\w*\b|\bsimulierung\w*\b|\bsimulieren\w*\b|"
+    r"\b\w*simulat(?:ion|ing|or)\w*\b|"
     r"\bsimulator\w*\b|\bdiscrete[\s-]*event\b|\bdigital[\s-]*twin\w*\b|"
     r"\bdigital(?:er|e|es)?\s+zwilling\w*\b|"
     r"\b(?:logistik|lager|produktions?|fertigungs?|anlagen|fabrik|werks?)simulat\w*\b",
     re.IGNORECASE,
-)
-CONTEXT_TERMS = re.compile(
-    r"\bmaterial[\s-]*flow\w*\b|\bmaterialfluss\w*\b|\bintralogistics?\b|"
-    r"\bintralogistik\w*\b|\blogistics?\b|\blogistik\w*\b|\bwarehouse\w*\b|"
-    r"\bwarehousing\b|\blager\w*\b|\bdistribution cent(?:er|re)\b|"
-    r"\bsupply[\s-]*chain\b|\bproduction\w*\b|\bproduktion\w*\b|"
-    r"\bmanufactur\w*\b|\bfertigung\w*\b|\bfactory\b|\bfabrik\w*\b|"
-    r"\bplant\b|\banlagen\w*\b",
-    re.IGNORECASE | re.VERBOSE,
 )
 PLANNING_TERMS = re.compile(
     r"\bplanning\b|\bplanner\w*\b|\bplanung\w*\b|\bplaner\w*\b|"
@@ -98,68 +92,120 @@ PLANNING_TERMS = re.compile(
     r"\bwarehouse design\b|\blogistics design\b|\blayout(?:planung| planning)?\b",
     re.IGNORECASE,
 )
-ROLE_TERMS = re.compile(
-    r"\b(?:simulation|simulations)\s+(?:engineer\w*|ingenieur\w*|consultant\w*|"
-    r"specialist\w*|planner\w*|developer\w*|berater\w*|planer\w*)\b",
-    re.IGNORECASE,
-)
 SIMULATION_TOOLS = re.compile(
-    r"\banylogic\b|\bflexsim\b|\bplant simulation\b|\btecnomatix\b|"
+    r"\banylogic\b|\bflexsim\b|\bplant\s*simulation\b|\btecnomatix\b|"
     r"\bvisual components\b|\bsimio\b|\bwitness\b|\bautomod\b|\bjaamsim\b|"
     r"\benterprise dynamics\b|\bdosimis(?:-3)?\b|\bemulate3d\b|\bsimul8\b|"
-    r"\barena simulation\b",
+    r"\barena(?:\s+simulation)?\b|\bextendsim\b|\bextend\s+sim\b|"
+    r"\bpromodel\b|\bem[\s-]*plant\b|\bsimpy\b|\bsalabim\b|\bpydsol\b|"
+    r"\bhades\b|\bakatosh\b",
+    re.IGNORECASE,
+)
+PROFILE_ROLE_TERMS = re.compile(
+    r"\b(?:engineer\w*|ingenieur\w*|\w*ingenieur\w*|analyst\w*|planner\w*|planer\w*|"
+    r"consultant\w*|berater\w*|specialist\w*|spezialist\w*|scientist\w*|"
+    r"researcher\w*|forscher\w*|technician\w*|techniker\w*|technologist\w*|"
+    r"developer\w*|entwickler\w*|designer\w*|manager\w*|projektleiter\w*|"
+    r"teamleader|teamleiter\w*|supervisor|\w*planung\w*)\b",
+    re.IGNORECASE,
+)
+PROFILE_SPECIALTY_TERMS = re.compile(
+    r"\b(?:simulation\w*|material[\s-]*flow\w*|materialfluss\w*|"
+    r"intralogistics?\w*|intralogistik\w*|logistics?\w*|logistik\w*|"
+    r"warehouse\w*|lager\w*|production\w*|produktion\w*|manufactur\w*|"
+    r"fertigung\w*|industrial\w*|industrie\w*|process\w*|prozess\w*|"
+    r"systems?\s+(?:engineering|engineer\w*)|systemingenieur\w*|automation|automatis\w*|"
+    r"controls?|steuerung\w*|supply[\s-]*chain|quality|qualit[aä]t\w*|"
+    r"operations research|data analyst|business intelligence|digital[\s-]*twin|"
+    r"digitaler?\s+zwilling\w*|fleet|robot\w*|agv|as[/\s-]*rs|"
+    r"autostore|conveyor|material[\s-]*handling)\b",
+    re.IGNORECASE,
+)
+PROFILE_JOB_CONTEXT_TERMS = re.compile(
+    r"\b(?:material[\s-]*flow\w*|materialfluss\w*|intralogistics?\w*|"
+    r"intralogistik\w*|logistics?\w*|logistik\w*|warehouse\w*|lager\w*|"
+    r"supply[\s-]*chain|manufactur\w*|fertigung\w*|"
+    r"produktions?simulat\w*|fertigungssimulat\w*|"
+    r"production[\s-]*(?:line|planning|planner|system|engineer\w*|engineering|simulation|digital[\s-]*twin)|"
+    r"industrial[\s-]*(?:engineer\w*|engineering)|factory|fabrik\w*|"
+    r"automation|automatis\w*|controls?|"
+    r"steuerung\w*|robot\w*|agv|as[/\s-]*rs|autostore|conveyor|"
+    r"material[\s-]*handling|mechatron\w*|process[\s-]*(?:engineering|engineer\w*)|"
+    r"quality[\s-]*(?:engineering|engineer)|operations research)\b",
+    re.IGNORECASE,
+)
+PROFILE_DESCRIPTION_CONTEXT_TERMS = re.compile(
+    r"\b(?:material[\s-]*flow\w*|materialfluss\w*|intralogistics?\w*|"
+    r"intralogistik\w*|logistics?\w*|logistik\w*|warehouse\w*|lager\w*|"
+    r"supply[\s-]*chain|manufactur\w*|fertigung\w*|production[\s-]*"
+    r"(?:line|planning|planner|system|engineering|simulation|digital[\s-]*twin)|"
+    r"industrial[\s-]*engineering|factory|fabrik\w*|plant[\s-]*simulation|"
+    r"agv|amr|as[/\s-]*rs|autostore|conveyor|material[\s-]*handling|"
+    r"quality[\s-]*(?:engineering|engineer))\b",
+    re.IGNORECASE,
+)
+PROFILE_CORE_ROLE_TERMS = re.compile(
+    r"\b(?:engineers?\b|ingenieur\w*|\w*ingenieur\w*|analyst\w*|planner\w*|"
+    r"\w*planung\w*|planer\w*|consultant\w*|berater\w*|specialist\w*|"
+    r"spezialist\w*|scientist\w*|researcher\w*|forscher\w*|technologist\w*|"
+    r"developer\w*|entwickler\w*|designer\w*)\b",
+    re.IGNORECASE,
+)
+PROFILE_SIMULATION_DOMAIN_TERMS = re.compile(
+    r"\b(?:(?:material[\s-]*flow|materialfluss|intralogistics?|intralogistik|"
+    r"logistics?|logistik|warehouse|lager|manufactur\w*|fertigung\w*|"
+    r"production[\s-]*(?:line|planning|system|engineering)|factory|fabrik|"
+    r"plant[\s-]*simulation|industrial[\s-]*engineering)"
+    r".{0,60}(?:simulat\w*|discrete[\s-]*event|digital[\s-]*twin|"
+    r"model(?:ling|ing)?)|(?:simulat\w*|discrete[\s-]*event|digital[\s-]*twin|"
+    r"model(?:ling|ing)?).{0,60}(?:material[\s-]*flow|materialfluss|"
+    r"intralogistics?|intralogistik|logistics?|logistik|warehouse|lager|"
+    r"manufactur\w*|fertigung\w*|production[\s-]*(?:line|planning|system|"
+    r"engineering)|factory|fabrik|plant[\s-]*simulation|industrial[\s-]*engineering))\b",
+    re.IGNORECASE | re.DOTALL,
+)
+PROFILE_SOFTWARE_SKILLS = re.compile(
+    r"\bpython\b|\bc\s*#\b|\bsimtalk\b|\bsql\b|\bpower\s*bi\b|"
+    r"\btableau\b|\bmatlab\b|\bpy(?:torch|thon)\b|\bdata analytics?\b",
+    re.IGNORECASE,
+)
+PROFILE_AUTOMATION_SKILLS = re.compile(
+    r"\bplc\b|\bkuka\b|\bagv\b|\bamr\b|\brobot\w*\b|\bcontrols?\b|"
+    r"\bsteuerung\w*\b|\bautostore\b|\bmaterial[\s-]*handling\b|"
+    r"\bmechatron\w*\b|\bautomation\b|\bautomatis\w*\b",
+    re.IGNORECASE,
+)
+PROFILE_METHOD_SKILLS = re.compile(
+    r"\bbottleneck\w*\b|\bthroughput\b|\blayout\w*\b|\blean\b|"
+    r"\bsix[\s-]*sigma\b|\boptimization\b|\boptimisation\b|"
+    r"\boptimierung\w*\b|\bcontinuous improvement\b|\bkaizen\b|"
+    r"\bproduction planning\b|\bproduktionsplanung\b",
+    re.IGNORECASE,
+)
+PROFILE_STUDENT_ROLE_TERMS = re.compile(
+    r"\b(?:intern\w*|werkstudent\w*|student\w*|praktik\w*|trainee|"
+    r"apprentice\w*|ausbildung)\b",
+    re.IGNORECASE,
+)
+PROFILE_GENERIC_SOFTWARE_ROLE_TERMS = re.compile(
+    r"\b(?:software|developer|entwickler|programmer|programmierer)\b",
+    re.IGNORECASE,
+)
+PROFILE_NONMATCH_TERMS = re.compile(
+    r"\b(?:cae|fea|finite[\s-]*element\w*|cfd|computational fluid dynamics|"
+    r"account[\s-]*(?:manager|executive|director))\b",
     re.IGNORECASE,
 )
 NON_TARGET_ROLE_TERMS = re.compile(
     r"\b(?:hr|human resources|personalwesen|personalreferent\w*|recruit\w*|"
-    r"sales|vertrieb\w*|verkauf\w*|key[\s-]*account|business development|"
+    r"sales|vertrieb\w*|verkauf\w*|key[\s-]*account|account[\s-]*(?:manager|executive|director)|"
+    r"business development|"
     r"einkauf\w*|procurement|purchasing|(?:project|projekt)?controller\w*|"
     r"controlling|finance|accountant\w*|buchhaltung|marketing|"
     r"full[\s-]*stack|frontend|backend|systemadministrator\w*|"
     r"system administrator|it support|initiativ\w*)\b",
     re.IGNORECASE,
 )
-TECHNICAL_ROLE_TERMS = re.compile(
-    r"\b(?:\w*ingenieur\w*|engineer\w*|techniker\w*|technician\w*|"
-    r"technologist\w*|developer\w*|entwickler\w*|consultant\w*|berater\w*|"
-    r"planner\w*|planer\w*|projektleiter\w*|project manager|project engineer)\b",
-    re.IGNORECASE,
-)
-INTRALOGISTICS_TECH_TERMS = re.compile(
-    r"\bautostore\b|\bas[/\s-]*rs\b|\bautomated storage and retrieval\b|"
-    r"\bmaterial[\s-]*handling\b",
-    re.IGNORECASE,
-)
-WAREHOUSE_SYSTEM_TERMS = re.compile(
-    r"\bwarehouse management(?: system)?\b|\bwms\b",
-    re.IGNORECASE,
-)
-DOMAIN_BOARD_ROLE_TERMS = re.compile(
-    r"\b(?:engineer\w*|ingenieur\w*|techniker\w*|technician\w*|technologist\w*|"
-    r"developer\w*|designer\w*|specialist\w*|planer\w*|planner\w*|project manager|"
-    r"projektleiter\w*|supervisor|electrician|fitter|commission\w*|installation|"
-    r"maintenance|service engineer|system integration|process engineer|solution engineer)\b",
-    re.IGNORECASE,
-)
-DOMAIN_BOARD_SPECIFIC_TERMS = re.compile(
-    r"\b(?:simulation\w*|controls?|steuerung\w*|automation|automatis\w*|"
-    r"mechatron\w*|mechanical|electrical|logistical|logistics|logistik\w*|"
-    r"warehouse|intralogistics?|intralogistik\w*|material[\s-]*(?:flow|handling)|"
-    r"fleet|robot\w*|shuttle|conveyor|scada|plc|agv|as[/\s-]*rs|"
-    r"installation|commission\w*|electrician|"
-    r"sap ewm|system integration)\b",
-    re.IGNORECASE,
-)
-DOMAIN_BOARD_TECHNICAL_CATEGORIES = {
-    "engineering",
-    "engineering (electrical/mechanical)",
-    "installation & commissioning",
-    "installation / commissioning",
-    "on site services",
-    "project management",
-    "production & manufacturing",
-    "customer care / services",
-}
 DOMAIN_BOARD_NON_TARGET_CATEGORIES = {
     "sales",
     "internal services",
@@ -214,51 +260,140 @@ def find_country(location: str) -> str | None:
 def is_relevant(
     title: str, description: str, tags: str = "", domain_employer: bool = False
 ) -> bool:
+    score, _ = profile_match_score(title, description, tags, domain_employer)
+    return score > PROFILE_MATCH_THRESHOLD
+
+
+def profile_match_score(
+    title: str, description: str, tags: str = "", domain_employer: bool = False
+) -> tuple[int, list[str]]:
     if NON_TARGET_ROLE_TERMS.search(title):
-        return False
+        return 0, []
+    title = html.unescape(title)
+    title_text = " ".join((title, tags))
+    description_text = html.unescape(description)
+    description_text = re.sub(r"<[^>]+>", " ", description_text)
+    section = re.search(
+        r"\b(?:responsibilities|your role|the role|what you(?:'|’)ll do|"
+        r"aufgaben|deine aufgaben|ihre aufgaben|requirements|qualifications)\b",
+        description_text,
+        re.IGNORECASE,
+    )
+    if section:
+        description_text = description_text[section.start():]
+    description_text = re.sub(r"\s+", " ", description_text).strip()
+    text = " ".join((title, description_text, tags))
+    if PROFILE_NONMATCH_TERMS.search(title_text) and not MATERIAL_TERMS.search(title_text):
+        return 0, []
+    if re.search(
+        r"\b(?:cae|fea|finite[\s-]*element\w*|cfd|computational fluid dynamics)\b",
+        description_text,
+        re.IGNORECASE,
+    ) and not (
+        MATERIAL_TERMS.search(title_text)
+        or PROFILE_SIMULATION_DOMAIN_TERMS.search(title_text)
+        or PLANNING_TERMS.search(title_text)
+    ):
+        return 0, []
+    has_role = bool(PROFILE_ROLE_TERMS.search(title))
+    if PROFILE_GENERIC_SOFTWARE_ROLE_TERMS.search(title) and not (
+        PROFILE_JOB_CONTEXT_TERMS.search(title)
+        or MATERIAL_TERMS.search(text)
+        or PROFILE_SIMULATION_DOMAIN_TERMS.search(description_text)
+    ):
+        return 0, []
     if domain_employer:
         category = tags.casefold().strip()
         if category in DOMAIN_BOARD_NON_TARGET_CATEGORIES:
-            return False
-        if category in DOMAIN_BOARD_TECHNICAL_CATEGORIES:
-            return bool(
-                DOMAIN_BOARD_ROLE_TERMS.search(title)
-                or DOMAIN_BOARD_SPECIFIC_TERMS.search(title)
-            )
-        return bool(
-            DOMAIN_BOARD_SPECIFIC_TERMS.search(title)
-            and DOMAIN_BOARD_ROLE_TERMS.search(title)
-        )
-    title_text = " ".join((title, tags))
-    description_text = " ".join((description, tags))
-    title_context = bool(CONTEXT_TERMS.search(title))
-    if MATERIAL_TERMS.search(title) and TECHNICAL_ROLE_TERMS.search(title):
-        return True
-    if INTRALOGISTICS_TECH_TERMS.search(title) and TECHNICAL_ROLE_TERMS.search(title):
-        return True
-    if WAREHOUSE_SYSTEM_TERMS.search(title) and re.search(
-        r"\b(?:software|project|product|solution|system)\b", title, re.IGNORECASE
-    ):
-        return True
-    if title_context and (SIMULATION_TERMS.search(title) or PLANNING_TERMS.search(title)):
-        return True
-    if ROLE_TERMS.search(title) and CONTEXT_TERMS.search(description_text):
-        return True
-    if (
-        TECHNICAL_ROLE_TERMS.search(title)
-        and CONTEXT_TERMS.search(description_text)
-        and MATERIAL_TERMS.search(description_text)
+            return 0, []
+        if not (has_role and PROFILE_JOB_CONTEXT_TERMS.search(title)):
+            return 0, []
+
+    has_material_flow = bool(MATERIAL_TERMS.search(text))
+    has_target_context_title = bool(PROFILE_JOB_CONTEXT_TERMS.search(title))
+    has_specialty_title = bool(
+        PROFILE_SPECIALTY_TERMS.search(title) and has_target_context_title
+    )
+    has_simulation_title = bool(
+        SIMULATION_TERMS.search(title)
         and (
-            SIMULATION_TERMS.search(description_text)
-            or PLANNING_TERMS.search(description_text)
+            has_target_context_title
+            or PROFILE_DESCRIPTION_CONTEXT_TERMS.search(description_text)
         )
+    )
+    has_simulation_phrase = bool(
+        PROFILE_SIMULATION_DOMAIN_TERMS.search(description_text)
+    )
+    has_tool_context = bool(
+        SIMULATION_TOOLS.search(text)
+        and (
+            has_target_context_title
+            or PROFILE_DESCRIPTION_CONTEXT_TERMS.search(description_text)
+        )
+    )
+    has_planning_title = bool(
+        PLANNING_TERMS.search(title) and has_target_context_title
+    )
+    has_core_domain_title = bool(
+        has_target_context_title and PROFILE_CORE_ROLE_TERMS.search(title)
+    )
+
+    if has_material_flow:
+        domain_points = 45
+        reasons = ["Material-flow or intralogistics evidence"]
+    elif has_simulation_title or has_simulation_phrase or has_tool_context:
+        domain_points = 45
+        reasons = ["Simulation role/software with relevant industrial context"]
+    elif has_planning_title:
+        domain_points = 45
+        reasons = ["Logistics or production planning role"]
+    elif has_core_domain_title:
+        domain_points = 45
+        reasons = ["Engineering specialty stated in the job title"]
+    elif (
+        PROFILE_SPECIALTY_TERMS.search(title)
+        and PROFILE_DESCRIPTION_CONTEXT_TERMS.search(description_text)
     ):
-        return True
-    if SIMULATION_TOOLS.search(" ".join((title_text, description))) and (
-        title_context or ROLE_TERMS.search(title)
+        domain_points = 35
+        reasons = ["Related manufacturing, automation, logistics, or systems domain"]
+    else:
+        return 0, []
+
+    skill_points = 0
+    matched_skills: list[str] = []
+    if SIMULATION_TOOLS.search(text):
+        skill_points += 15
+        matched_skills.append("simulation software")
+    if PROFILE_SOFTWARE_SKILLS.search(text):
+        skill_points += 12
+        matched_skills.append("programming or data tools")
+    if PROFILE_AUTOMATION_SKILLS.search(text):
+        skill_points += 12
+        matched_skills.append("automation or controls")
+    if PROFILE_METHOD_SKILLS.search(text):
+        skill_points += 8
+        matched_skills.append("optimization or process methods")
+    skill_points = min(skill_points, 30)
+    if matched_skills:
+        reasons.append("Profile skills: " + ", ".join(matched_skills))
+
+    if PROFILE_CORE_ROLE_TERMS.search(title) and (
+        has_target_context_title or has_material_flow
     ):
-        return True
-    return False
+        role_points = 20
+        reasons.append("Role title matches the profile's engineering specialties")
+    elif has_role:
+        role_points = 12
+        reasons.append("Related technical role")
+    else:
+        role_points = 0
+
+    qualification_points = 10 if role_points == 20 else 5 if role_points else 0
+    score = min(100, domain_points + skill_points + role_points + qualification_points)
+    if PROFILE_STUDENT_ROLE_TERMS.search(title):
+        score = max(0, score - 15)
+        reasons.append("Reduced fit for student or trainee-level role")
+    return score, reasons
 
 
 def canonical_url(url: str) -> str:
@@ -287,7 +422,7 @@ def make_job(
     tags: Any = "",
     domain_employer: bool = False,
     now: date | None = None,
-) -> dict[str, str] | None:
+) -> dict[str, Any] | None:
     title_text = html.unescape(str(title or "")).strip()
     company_text = html.unescape(str(company or "Unspecified employer")).strip()
     location_text = html.unescape(str(location or "")).strip()
@@ -297,7 +432,10 @@ def make_job(
     country = find_country(location_text)
     if not title_text or not link or country is None:
         return None
-    if not is_relevant(title_text, description_text, tags_text, domain_employer):
+    match_score, match_reasons = profile_match_score(
+        title_text, description_text, tags_text, domain_employer
+    )
+    if match_score <= PROFILE_MATCH_THRESHOLD:
         return None
     today = (now or datetime.now(timezone.utc).date()).isoformat()
     return {
@@ -313,6 +451,9 @@ def make_job(
         "source": source,
         "tags": tags_text,
         "domain_employer": "true" if domain_employer else "false",
+        "match_score": match_score,
+        "match_reasons": match_reasons,
+        "profile_match_version": PROFILE_MATCH_VERSION,
     }
 
 
@@ -685,7 +826,7 @@ def fetch_workable(account: str) -> list[dict[str, Any]]:
 
 def normalize_source_jobs(
     raw_jobs: list[dict[str, Any]], source: str, now: date
-) -> list[dict[str, str]]:
+) -> list[dict[str, Any]]:
     normalized = []
     for raw in raw_jobs:
         job = make_job(
@@ -706,7 +847,9 @@ def identity(job: dict[str, Any]) -> str:
     return "|".join(re.sub(r"\W+", " ", str(field).casefold()).strip() for field in fields)
 
 
-def deduplicate(jobs: list[dict[str, str]], previous: list[dict[str, Any]] | None = None) -> list[dict[str, str]]:
+def deduplicate(
+    jobs: list[dict[str, Any]], previous: list[dict[str, Any]] | None = None
+) -> list[dict[str, Any]]:
     previous_by_id = {identity(job): job for job in previous or []}
     unique: dict[str, dict[str, str]] = {}
     for job in jobs:
@@ -726,8 +869,8 @@ def deduplicate(jobs: list[dict[str, str]], previous: list[dict[str, Any]] | Non
 
 
 def merge_with_previous(
-    current: list[dict[str, str]], previous: list[dict[str, Any]]
-) -> list[dict[str, str]]:
+    current: list[dict[str, Any]], previous: list[dict[str, Any]]
+) -> list[dict[str, Any]]:
     merged = deduplicate(current, previous)
     current_ids = {identity(job) for job in merged}
     for old_job in previous:
@@ -735,11 +878,28 @@ def merge_with_previous(
         title = str(old_job.get("title") or "")
         tags = str(old_job.get("tags") or "")
         domain_employer = str(old_job.get("domain_employer") or "").casefold() == "true"
-        if key not in current_ids and is_relevant(title, "", tags, domain_employer):
-            retained = {
-                str(field): str(value or "")
-                for field, value in old_job.items()
-            }
+        try:
+            old_score = int(old_job.get("match_score", 0) or 0)
+        except (TypeError, ValueError):
+            old_score = 0
+        score, reasons = profile_match_score(title, "", tags, domain_employer)
+        try:
+            old_version = int(old_job.get("profile_match_version", 0) or 0)
+        except (TypeError, ValueError):
+            old_version = 0
+        if key not in current_ids and (
+            (old_version == PROFILE_MATCH_VERSION and old_score > PROFILE_MATCH_THRESHOLD)
+            or score > PROFILE_MATCH_THRESHOLD
+        ):
+            retained = dict(old_job)
+            retained["match_score"] = (
+                old_score if old_version == PROFILE_MATCH_VERSION else score
+            )
+            if old_version == PROFILE_MATCH_VERSION:
+                retained["match_reasons"] = old_job.get("match_reasons") or reasons
+            else:
+                retained["match_reasons"] = reasons
+            retained["profile_match_version"] = PROFILE_MATCH_VERSION
             retained["status"] = "retained"
             retained["last_seen"] = (
                 parse_date(old_job.get("last_seen"))
@@ -752,14 +912,17 @@ def merge_with_previous(
     return sorted(
         merged,
         key=lambda item: (
+            int(item.get("match_score") or 0),
             item.get("posted_at") or item.get("first_seen") or "",
-            item.get("title", "").casefold(),
+            str(item.get("title", "")).casefold(),
         ),
         reverse=True,
     )
 
 
-def remove_expired(jobs: list[dict[str, str]], today: date, max_age_days: int = MAX_AGE_DAYS) -> list[dict[str, str]]:
+def remove_expired(
+    jobs: list[dict[str, Any]], today: date, max_age_days: int = MAX_AGE_DAYS
+) -> list[dict[str, Any]]:
     cutoff = today - timedelta(days=max_age_days)
     retained = []
     for job in jobs:
@@ -777,7 +940,7 @@ def remove_expired(jobs: list[dict[str, str]], today: date, max_age_days: int = 
 
 
 def build_stats(
-    jobs: list[dict[str, str]], today: date, updated_at: str | None = None
+    jobs: list[dict[str, Any]], today: date, updated_at: str | None = None
 ) -> dict[str, Any]:
     country_counts = {
         country: sum(job.get("country") == country for job in jobs)
@@ -793,6 +956,9 @@ def build_stats(
         "active_jobs": sum(job.get("status", "active") == "active" for job in jobs),
         "retained_jobs": sum(job.get("status") == "retained" for job in jobs),
         "target_active_jobs": TARGET_ACTIVE_JOBS,
+        "profile_match_threshold": PROFILE_MATCH_THRESHOLD,
+        "profile_match_version": PROFILE_MATCH_VERSION,
+        "profile_match_rule": f"strictly greater than {PROFILE_MATCH_THRESHOLD}%",
         "active_job_shortfall": max(
             0, TARGET_ACTIVE_JOBS - sum(job.get("status", "active") == "active" for job in jobs)
         ),
@@ -816,7 +982,7 @@ def escape_cell(value: Any) -> str:
     )
 
 
-def render_listings(jobs: list[dict[str, str]], updated_at: str | None = None) -> str:
+def render_listings(jobs: list[dict[str, Any]], updated_at: str | None = None) -> str:
     active_count = sum(job.get("status", "active") == "active" for job in jobs)
     retained_count = len(jobs) - active_count
     countries = [
@@ -825,7 +991,8 @@ def render_listings(jobs: list[dict[str, str]], updated_at: str | None = None) -
     ]
     opening_label = "active job" if active_count == 1 else "active jobs"
     lines: list[str] = [
-        f"**{active_count} {opening_label}** · **Target:** {TARGET_ACTIVE_JOBS} "
+        f"**{active_count} {opening_label} above {PROFILE_MATCH_THRESHOLD}% profile fit** · "
+        f"**Target:** {TARGET_ACTIVE_JOBS} "
         f"(**shortfall: {max(0, TARGET_ACTIVE_JOBS - active_count)}**) · "
         f"**Retained:** {retained_count} · **Last scan:** {updated_at or 'date unavailable'} · "
         "**Refresh:** every 8 hours (UTC)",
@@ -845,23 +1012,37 @@ def render_listings(jobs: list[dict[str, str]], updated_at: str | None = None) -
             lines.extend(("_No matching openings in the latest scan._", ""))
             continue
         lines.extend((
-            "| Role | Company | Location | Posted | Status |",
-            "| --- | --- | --- | --- | --- |",
+            "| Role | Fit | Why it matches | Company | Location | Posted | Status |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
         ))
+        country_jobs.sort(
+            key=lambda job: (
+                int(job.get("match_score") or 0),
+                job.get("posted_at") or job.get("first_seen") or "",
+            ),
+            reverse=True,
+        )
         for job in country_jobs:
             title = escape_cell(job["title"])
             url = urllib.parse.quote(job["url"], safe=":/?#@!$&'*,;=+-%")
             posted = escape_cell(job.get("posted_at") or "Date not provided")
             status = "Retained" if job.get("status") == "retained" else "Active"
+            score = job.get("match_score")
+            fit = f"{score}%" if score not in (None, "") else "Not scored"
+            reasons = job.get("match_reasons") or []
+            if not isinstance(reasons, list):
+                reasons = [str(reasons)]
             lines.append(
-                f"| [{title}]({url}) | {escape_cell(job['company'])} | "
+                f"| [{title}]({url}) | {escape_cell(fit)} | "
+                f"{escape_cell('; '.join(str(reason) for reason in reasons))} | "
+                f"{escape_cell(job['company'])} | "
                 f"{escape_cell(job['location'])} | {posted} | {status} |"
             )
         lines.append("")
     return "\n".join(lines).strip()
 
 
-def update_readme(path: Path, jobs: list[dict[str, str]], updated_at: str | None = None) -> None:
+def update_readme(path: Path, jobs: list[dict[str, Any]], updated_at: str | None = None) -> None:
     content = path.read_text(encoding="utf-8")
     start = content.find(START_MARKER)
     end = content.find(END_MARKER)
@@ -880,7 +1061,7 @@ def load_previous(path: Path) -> list[dict[str, Any]]:
     return [job for job in payload["jobs"] if isinstance(job, dict)]
 
 
-def collect(config: dict[str, Any], today: date) -> tuple[list[dict[str, str]], list[str]]:
+def collect(config: dict[str, Any], today: date) -> tuple[list[dict[str, Any]], list[str]]:
     providers: list[tuple[str, Any]] = []
     if config.get("arbeitnow", True):
         providers.append(("Arbeitnow", fetch_arbeitnow))
@@ -903,7 +1084,7 @@ def collect(config: dict[str, Any], today: date) -> tuple[list[dict[str, str]], 
     if not providers:
         raise ValueError("At least one job source must be enabled in the config")
 
-    collected: list[dict[str, str]] = []
+    collected: list[dict[str, Any]] = []
     errors: list[str] = []
     for source, fetcher in providers:
         try:
@@ -937,7 +1118,13 @@ def main(argv: list[str] | None = None) -> int:
         update_readme(args.readme, jobs, updated_at)
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(
-            json.dumps({"updated_at": updated_at, "job_count": len(jobs), "jobs": jobs}, indent=2, ensure_ascii=False) + "\n",
+            json.dumps({
+                "updated_at": updated_at,
+                "job_count": len(jobs),
+                "profile_match_threshold": PROFILE_MATCH_THRESHOLD,
+                "profile_match_version": PROFILE_MATCH_VERSION,
+                "jobs": jobs,
+            }, indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
         )
         args.stats.parent.mkdir(parents=True, exist_ok=True)
