@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 01:29 UTC",
-  "job_count": 38,
+  "updated_at": "2026-12-09 22:50 UTC",
+  "job_count": 43,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
@@ -13,7 +13,7 @@
       "posted_at": "2026-12-08",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "R&D",
       "domain_employer": "false",
@@ -34,7 +34,7 @@
       "posted_at": "2026-12-08",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "R&D",
       "domain_employer": "false",
@@ -55,7 +55,7 @@
       "posted_at": "2026-12-08",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "R&D",
       "domain_employer": "false",
@@ -126,6 +126,90 @@
       "match_reasons": [
         "Material-flow or intralogistics evidence",
         "Profile skills: simulation software",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Test Analyst Product Control (m/w/d)",
+      "company": "Callista Group AG",
+      "location": "Zürich, Zürich, Switzerland",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-test-analyst-product-control-zurich-379960",
+      "posted_at": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Engineering",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Process Engineer HIB Studio (junior, medior, senior)",
+      "company": "Hegeman Bouw & Infra",
+      "location": "Amersfoort, Utrecht, Nederland",
+      "country": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/hegeman-bouw-infra/process-engineer-hib-studio-junior-medior-senior-amersfoort-396010",
+      "posted_at": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Hegeman Industrieel Bouwen",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Ecommerce Automation Engineer",
+      "company": "Suitsupply",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/ecommerce-automation-engineer-amsterdam-382395",
+      "posted_at": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "E-Commerce",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Karlsruhe, Baden-Württemberg, Deutschland",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-284333",
+      "posted_at": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Customer Cluster Finance",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools",
         "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
@@ -583,7 +667,7 @@
       "posted_at": "2026-12-08",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Pre-Development",
       "domain_employer": "false",
@@ -604,7 +688,7 @@
       "posted_at": "2026-12-08",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "",
       "domain_employer": "false",
@@ -618,7 +702,7 @@
     {
       "title": "SAP EWM Senior Consultant für Logistikprojekte (m/f/d)",
       "company": "KNAPP IT Solutions GmbH",
-      "location": "Klagenfurt | Wien | Raaba-Grambach, Austria",
+      "location": "Wien | Klagenfurt | Raaba-Grambach, Austria",
       "country": "Austria",
       "url": "https://www.knapp.com/en/jobs/sap-ewm-senior-consultant-fuer-logistikprojekte-m-f-d",
       "posted_at": "",
@@ -724,7 +808,7 @@
       "posted_at": "2026-12-08",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-09",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Projectlead & Business Analyst",
       "domain_employer": "false",
@@ -795,6 +879,27 @@
       "match_reasons": [
         "Material-flow or intralogistics evidence",
         "Profile skills: automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Project Manager (m/f/d) – Integrated Security, Access Control & Workforce Management",
+      "company": "Primion Technology GmbH",
+      "location": "Frankfurt, Hessen, Germany",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/primion-technology-gmbh/senior-project-manager-integrated-security-access-control-workforce-management-frankfurt-89834",
+      "posted_at": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Project Operations Mitte",
+      "domain_employer": "false",
+      "match_score": 72,
+      "match_reasons": [
+        "Related manufacturing, automation, logistics, or systems domain",
+        "Profile skills: automation or controls, optimization or process methods",
         "Related technical role"
       ],
       "profile_match_version": 4
