@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-12-12 00:55 UTC",
-  "job_count": 63,
+  "updated_at": "2026-12-12 23:28 UTC",
+  "job_count": 72,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
+    {
+      "title": "Senior Software Developer: Inference Infrastructure (Token Factory)",
+      "company": "Nebius",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-software-developer-inference-infrastructure-token-factory-amsterdam-245459",
+      "posted_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Backend",
+      "domain_employer": "false",
+      "match_score": 100,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
     {
       "title": "Lab Automation Engineer",
       "company": "Adaptyv",
@@ -13,7 +34,7 @@
       "posted_at": "2026-12-10",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-12",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Automation",
       "domain_employer": "false",
@@ -21,6 +42,27 @@
       "match_reasons": [
         "Engineering specialty stated in the job title",
         "Profile skills: programming or data tools, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Machine Learning Engineer – Agentic Command & Control (All genders)",
+      "company": "Skdse",
+      "location": "Berlin; Munich, Bavaria",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/machine-learning-engineer-agentic-command-control-all-genders-berlin-munich-bavaria-227323",
+      "posted_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Minerva Frontline",
+      "domain_employer": "false",
+      "match_score": 99,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls",
         "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
@@ -34,7 +76,7 @@
       "posted_at": "2026-12-11",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Data Processing Data Engineer",
       "domain_employer": "false",
@@ -76,7 +118,7 @@
       "posted_at": "2026-12-10",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-12",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Automation",
       "domain_employer": "false",
@@ -118,7 +160,7 @@
       "posted_at": "2026-12-10",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-12",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Automation",
       "domain_employer": "false",
@@ -236,6 +278,48 @@
       "profile_match_version": 4
     },
     {
+      "title": "QA Automation Engineer - BeReal",
+      "company": "BeReal",
+      "location": "Paris",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/bereal/qa-automation-engineer-bereal-paris-120894",
+      "posted_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "BeReal",
+      "domain_employer": "false",
+      "match_score": 95,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Automatisierungsingenieur:in",
+      "company": "cross-ING AG",
+      "location": "Dietlikon, Zürich, Schweiz",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/automatisierungsingenieurin-dietlikon-193349",
+      "posted_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Zürich-Schaffhausen",
+      "domain_employer": "false",
+      "match_score": 95,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Growth Engineer – Outbound & Data Automation (m/w/d)",
       "company": "eFLY Marketplace Services GmbH",
       "location": "Stuttgart",
@@ -244,7 +328,7 @@
       "posted_at": "2026-12-11",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "CRM Direct Marketing",
       "domain_employer": "false",
@@ -341,6 +425,48 @@
       "profile_match_version": 4
     },
     {
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "country": "Austria",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895",
+      "posted_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Web App Development",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Application Engineer (m/w/d)",
+      "company": "HÖRMANN Intralogistics Solutions Ges.m.b.H",
+      "location": "Frohnleiten, Steiermark, AT",
+      "country": "Austria",
+      "url": "https://hoermann-intralogistics.softgarden.io/job/66668083/Application-Engineer-m-w-d-?jobDbPVId=293334507",
+      "posted_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "UAV Software and Controls Engineer",
       "company": "Se3",
       "location": "Munich",
@@ -349,7 +475,7 @@
       "posted_at": "2026-12-11",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Software",
       "domain_employer": "false",
@@ -370,7 +496,7 @@
       "posted_at": "2026-12-11",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Industrial Engineering",
       "domain_employer": "false",
@@ -727,7 +853,7 @@
       "posted_at": "2026-11-11",
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-12",
-      "status": "active",
+      "status": "retained",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
       "tags": "",
       "domain_employer": "false",
@@ -977,6 +1103,28 @@
       "profile_match_version": 4
     },
     {
+      "title": "Working Student - Business Analyst Logistics",
+      "company": "Teampicnic",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-business-analyst-logistics-amsterdam-414076",
+      "posted_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Students",
+      "domain_employer": "false",
+      "match_score": 84,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls",
+        "Role title matches the profile's engineering specialties",
+        "Reduced fit for student or trainee-level role"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Process Engineer Realization",
       "company": "TGW Logistics",
       "location": "Wels, Austria",
@@ -1006,7 +1154,7 @@
       "posted_at": "2026-12-11",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Product",
       "domain_employer": "false",
@@ -1057,6 +1205,26 @@
         "Related manufacturing, automation, logistics, or systems domain",
         "Profile skills: programming or data tools, automation or controls",
         "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Logistics Specialist",
+      "company": "Andercore",
+      "location": "Berlin",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/andercore/logistics-specialist-berlin-223218",
+      "posted_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Operations",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
     },
@@ -1177,6 +1345,27 @@
       "match_reasons": [
         "Material-flow or intralogistics evidence",
         "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Software Project Manager (Warehouse Management)",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Zurich, Zürich, Switzerland",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/software-project-manager-warehouse-management-zurich-263696",
+      "posted_at": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Projectlead & Business Analyst",
+      "domain_employer": "false",
+      "match_score": 74,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls",
+        "Related technical role"
       ],
       "profile_match_version": 4
     },
