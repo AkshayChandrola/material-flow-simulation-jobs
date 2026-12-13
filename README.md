@@ -9,7 +9,7 @@ The collector uses public job-board feeds and official career listings from Arbe
 ## Live job dashboard
 
 <!-- jobs:start -->
-**39 active jobs above 70% profile fit** · **Target:** 50 (**shortfall: 11**) · **Retained:** 33 · **Last scan:** 2026-12-12 23:28 UTC · **Refresh:** every 8 hours (UTC)
+**38 active jobs above 70% profile fit** · **Target:** 50 (**shortfall: 12**) · **Retained:** 34 · **Last scan:** 2026-12-13 10:30 UTC · **Refresh:** every 8 hours (UTC)
 
 [All jobs JSON](data/jobs.json) · [Country/source statistics](data/stats.json)
 
@@ -41,7 +41,7 @@ Browse by country: [Germany (30)](#germany) · [Austria (15)](#austria) · [Swit
 | [Werkstudent Fabrikplanung und Dual Studierende (w/m/d)](https://karriere.hoermann-gruppe.com/jobs/67215805/Werkstudent-Fabrikplanung-und-Dual-Studierende-w-m-d-) | 85% | Material-flow or intralogistics evidence; Profile skills: simulation software, automation or controls, optimization or process methods; Role title matches the profile's engineering specialties; Reduced fit for student or trainee-level role | HÖRMANN Rawema Engineering & Consulting GmbH | Chemnitz, Sachsen, Deutschland | 2026-11-04 | Retained |
 | [Security & Quality Assurance Engineer](https://www.arbeitnow.com/jobs/companies/terraquantum/security-quality-assurance-engineer-munich-463854) | 82% | Related manufacturing, automation, logistics, or systems domain; Profile skills: programming or data tools, automation or controls, optimization or process methods; Related technical role | Terraquantum | Munich | 2026-12-11 | Retained |
 | [Data Scientist (Measurement & Signal Processing) (f/m/d)](https://www.arbeitnow.com/jobs/companies/quantumdiamonds/data-scientist-measurement-signal-processing-munich-358820) | 76% | Related manufacturing, automation, logistics, or systems domain; Profile skills: programming or data tools, automation or controls; Related technical role | Quantumdiamonds | Munich HQ | 2026-12-08 | Retained |
-| [Logistics Specialist](https://www.arbeitnow.com/jobs/companies/andercore/logistics-specialist-berlin-223218) | 75% | Engineering specialty stated in the job title; Role title matches the profile's engineering specialties | Andercore | Berlin | 2026-12-12 | Active |
+| [Logistics Specialist](https://www.arbeitnow.com/jobs/companies/andercore/logistics-specialist-berlin-223218) | 75% | Engineering specialty stated in the job title; Role title matches the profile's engineering specialties | Andercore | Berlin | 2026-12-12 | Retained |
 | [SAP EWM Senior Consultant für Logistikprojekte (m/f/d)](https://www.knapp.com/en/jobs/sap-ewm-senior-consultant-fuer-logistikprojekte-m-f-d-2) | 75% | Engineering specialty stated in the job title; Role title matches the profile's engineering specialties | KNAPP IT Solutions Deutschland GmbH | Würzburg, Germany | Date not provided | Active |
 | [Junior SAP EWM Consultant für Intralogistikprojekte (m/w/d)](https://www.knapp.com/en/jobs/junior-sap-ewm-consultant-fuer-intralogistikprojekte-m-w-d) | 75% | Material-flow or intralogistics evidence; Role title matches the profile's engineering specialties | KNAPP IT Solutions Deutschland GmbH | Würzburg, Germany | Date not provided | Active |
 | [Techniker AutoStore® (m/w/d)](https://hoermann-logistik.softgarden.io/job/62383614/Techniker-AutoStore-m-w-d-?jobDbPVId=291409441) | 74% | Material-flow or intralogistics evidence; Profile skills: automation or controls; Related technical role | HÖRMANN Intralogistics Solutions GmbH | Deutschland, DE | 2026-11-23 | Active |

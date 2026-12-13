@@ -1,14 +1,14 @@
 {
   "total_jobs": 72,
-  "active_jobs": 39,
-  "retained_jobs": 33,
+  "active_jobs": 38,
+  "retained_jobs": 34,
   "target_active_jobs": 50,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "profile_match_rule": "strictly greater than 70%",
-  "active_job_shortfall": 11,
+  "active_job_shortfall": 12,
   "unique_companies": 37,
-  "last_updated": "2026-12-12 23:28 UTC",
+  "last_updated": "2026-12-13 10:30 UTC",
   "retention_days": 30,
   "country_counts": {
     "Germany": 30,
