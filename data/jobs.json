@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16 03:17 UTC",
-  "job_count": 92,
+  "updated_at": "2026-12-16 18:29 UTC",
+  "job_count": 96,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
@@ -76,7 +76,7 @@
       "posted_at": "2026-12-15",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "IT",
       "domain_employer": "false",
@@ -97,7 +97,7 @@
       "posted_at": "2026-12-15",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "IT",
       "domain_employer": "false",
@@ -118,7 +118,7 @@
       "posted_at": "2026-12-15",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "IT",
       "domain_employer": "false",
@@ -656,6 +656,69 @@
       "profile_match_version": 4
     },
     {
+      "title": "Senior Controls Engineer",
+      "company": "AMF Bakery Systems B.V.",
+      "location": "Gorinchem, Zuid-Holland, Nederland",
+      "country": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-481524",
+      "posted_at": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Electrical Engineering",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Forward Deployed Robotics Engineer – Hardware, Software & Customer Installations (m/f/d)",
+      "company": "Batch Robotics GmbH",
+      "location": "Munich",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-467774",
+      "posted_at": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Automation Engineering",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Simulation role/software with relevant industrial context",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Field Service Engineer (m/f/d) – Autostore Material Handling",
+      "company": "HÖRMANN Industries GmbH",
+      "location": "Kassel, Hessen, DE",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/68757115/Field-Service-Engineer-m-f-d-%E2%80%93-Autostore-Material-Handling",
+      "posted_at": "2026-12-16",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Material Planner / Buyer (f/m/d)",
       "company": "Quantumdiamonds",
       "location": "Munich HQ",
@@ -664,7 +727,7 @@
       "posted_at": "2026-12-15",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Business",
       "domain_employer": "false",
@@ -1118,27 +1181,6 @@
       "profile_match_version": 4
     },
     {
-      "title": "Field Service Engineer (m/f/d) – Autostore Material Handling",
-      "company": "HÖRMANN Industries GmbH",
-      "location": "Kassel, Hessen, DE",
-      "country": "Germany",
-      "url": "https://karriere.hoermann-gruppe.com/jobs/68757115/Field-Service-Engineer-m-f-d-%E2%80%93-Autostore-Material-Handling",
-      "posted_at": "2026-11-16",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-16",
-      "status": "active",
-      "source": "Softgarden:intralogistics-hoermann-gruppe",
-      "tags": "",
-      "domain_employer": "false",
-      "match_score": 87,
-      "match_reasons": [
-        "Material-flow or intralogistics evidence",
-        "Profile skills: automation or controls",
-        "Role title matches the profile's engineering specialties"
-      ],
-      "profile_match_version": 4
-    },
-    {
       "title": "Application Engineer (m/w/d)",
       "company": "HÖRMANN Intralogistics Solutions Ges.m.b.H",
       "location": "Frohnleiten, Steiermark, AT",
@@ -1273,7 +1315,7 @@
       "posted_at": "2026-12-15",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Product",
       "domain_employer": "false",
@@ -1566,6 +1608,26 @@
       "profile_match_version": 4
     },
     {
+      "title": "Data Warehouse & BI Developer",
+      "company": "Talmatch GmbH",
+      "location": "Zürich",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/talmatch-gmbh/data-warehouse-bi-developer-zurich-26710",
+      "posted_at": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Data Processing Data Engineer",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Senior SAP S/4HANA Consultant Logistics – MM/SD",
       "company": "SwissPeak Partners GmbH",
       "location": "Zurich, Zürich, Switzerland",
@@ -1628,7 +1690,7 @@
     {
       "title": "SAP EWM Senior Consultant für Logistikprojekte (m/f/d)",
       "company": "KNAPP IT Solutions GmbH",
-      "location": "Wien | Klagenfurt | Raaba-Grambach, Austria",
+      "location": "Klagenfurt | Wien | Raaba-Grambach, Austria",
       "country": "Austria",
       "url": "https://www.knapp.com/en/jobs/sap-ewm-senior-consultant-fuer-logistikprojekte-m-f-d",
       "posted_at": "",
@@ -1726,6 +1788,69 @@
       "profile_match_version": 4
     },
     {
+      "title": "Techniker (m/w/d) für Autostore & Materialflusssysteme",
+      "company": "HÖRMANN Industries GmbH",
+      "location": "Würzburg, Bayern, DE",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/68754065/Techniker-m-w-d-f%C3%BCr-Autostore-Materialflusssysteme",
+      "posted_at": "2026-12-16",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 74,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Software Project Manager (Warehouse Management)",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Zurich, Zürich, Switzerland",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/software-project-manager-warehouse-management-zurich-176459",
+      "posted_at": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Projectlead & Business Analyst",
+      "domain_employer": "false",
+      "match_score": 74,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Maintenance Technician (m/f/d) – Autostore Grid & Controls",
+      "company": "HÖRMANN Industries GmbH",
+      "location": "Frankfurt am Main, Hessen, DE",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/68757185/Maintenance-Technician-m-f-d-%E2%80%93-Autostore-Grid-Controls",
+      "posted_at": "2026-12-16",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-16",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 74,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Software Project Manager (Warehouse Management)",
       "company": "SwissPeak Partners GmbH",
       "location": "Zurich, Zürich, Switzerland",
@@ -1798,48 +1923,6 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-09",
       "status": "retained",
-      "source": "Softgarden:intralogistics-hoermann-gruppe",
-      "tags": "",
-      "domain_employer": "false",
-      "match_score": 74,
-      "match_reasons": [
-        "Material-flow or intralogistics evidence",
-        "Profile skills: automation or controls",
-        "Related technical role"
-      ],
-      "profile_match_version": 4
-    },
-    {
-      "title": "Techniker (m/w/d) für Autostore & Materialflusssysteme",
-      "company": "HÖRMANN Industries GmbH",
-      "location": "Würzburg, Bayern, DE",
-      "country": "Germany",
-      "url": "https://karriere.hoermann-gruppe.com/jobs/68754065/Techniker-m-w-d-f%C3%BCr-Autostore-Materialflusssysteme",
-      "posted_at": "2026-11-16",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-16",
-      "status": "active",
-      "source": "Softgarden:intralogistics-hoermann-gruppe",
-      "tags": "",
-      "domain_employer": "false",
-      "match_score": 74,
-      "match_reasons": [
-        "Material-flow or intralogistics evidence",
-        "Profile skills: automation or controls",
-        "Related technical role"
-      ],
-      "profile_match_version": 4
-    },
-    {
-      "title": "Maintenance Technician (m/f/d) – Autostore Grid & Controls",
-      "company": "HÖRMANN Industries GmbH",
-      "location": "Frankfurt am Main, Hessen, DE",
-      "country": "Germany",
-      "url": "https://karriere.hoermann-gruppe.com/jobs/68757185/Maintenance-Technician-m-f-d-%E2%80%93-Autostore-Grid-Controls",
-      "posted_at": "2026-11-16",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-16",
-      "status": "active",
       "source": "Softgarden:intralogistics-hoermann-gruppe",
       "tags": "",
       "domain_employer": "false",
