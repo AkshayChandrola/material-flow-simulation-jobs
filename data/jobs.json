@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-12-17 03:41 UTC",
-  "job_count": 100,
+  "updated_at": "2026-12-17 14:42 UTC",
+  "job_count": 105,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
+    {
+      "title": "Senior Data Warehouse Engineer / Pentaho Spezialist",
+      "company": "Coopers Group AG",
+      "location": "Zürich",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-data-warehouse-engineer-pentaho-spezialist-zurich-257192",
+      "posted_at": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Data Processing Data Engineer",
+      "domain_employer": "false",
+      "match_score": 100,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
     {
       "title": "Senior Data Warehouse Pentaho / Engineer (76085)",
       "company": "IQ Plus AG",
@@ -63,6 +84,27 @@
       "match_reasons": [
         "Engineering specialty stated in the job title",
         "Profile skills: programming or data tools, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Founding Robotics Engineer - Navigation and Safety",
+      "company": "Z3 Industries GmbH",
+      "location": "Stuttgart",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-navigation-and-safety-stuttgart-155945",
+      "posted_at": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Automation Engineering",
+      "domain_employer": "false",
+      "match_score": 99,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: programming or data tools, automation or controls",
         "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
@@ -496,7 +538,7 @@
       "posted_at": "2026-12-16",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Engineering",
       "domain_employer": "false",
@@ -706,7 +748,7 @@
       "posted_at": "2026-12-16",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "AI & Automation",
       "domain_employer": "false",
@@ -1532,7 +1574,7 @@
       "posted_at": "2026-12-17",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Consulting (Seniors)",
       "domain_employer": "false",
@@ -1671,6 +1713,66 @@
       "profile_match_version": 4
     },
     {
+      "title": "Senior SAP S/4HANA Consultant Logistics – MM/SD",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Zurich, Zürich, Switzerland",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-sap-s-4hana-consultant-logistics-mm-sd-zurich-119756",
+      "posted_at": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior DTC Demand Planner - Supply Chain EMEA (m/w/d)",
+      "company": "ARC'TERYX",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/arcteryx/senior-dtc-demand-planner-supply-chain-emea-amsterdam-243064",
+      "posted_at": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Supply Chain",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Logistics or production planning role",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Digital Manufacturing Engineer (m/f/d)",
+      "company": "TYTAN Technologies GmbH",
+      "location": "Munich, Bayern, Germany",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-digital-manufacturing-engineer-munich-33493",
+      "posted_at": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Operations",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Data Warehouse & BI Developer",
       "company": "Talmatch GmbH",
       "location": "Zürich",
@@ -1679,7 +1781,7 @@
       "posted_at": "2026-12-16",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Data Processing Data Engineer",
       "domain_employer": "false",
@@ -1753,7 +1855,7 @@
     {
       "title": "SAP EWM Senior Consultant für Logistikprojekte (m/f/d)",
       "company": "KNAPP IT Solutions GmbH",
-      "location": "Klagenfurt | Wien | Raaba-Grambach, Austria",
+      "location": "Wien | Klagenfurt | Raaba-Grambach, Austria",
       "country": "Austria",
       "url": "https://www.knapp.com/en/jobs/sap-ewm-senior-consultant-fuer-logistikprojekte-m-f-d",
       "posted_at": "",
@@ -1859,7 +1961,7 @@
       "posted_at": "2026-12-17",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Tech",
       "domain_employer": "false",
@@ -1901,7 +2003,7 @@
       "posted_at": "2026-12-16",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Projectlead & Business Analyst",
       "domain_employer": "false",
