@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 14:42 UTC",
-  "job_count": 105,
+  "updated_at": "2026-12-17 20:05 UTC",
+  "job_count": 108,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
@@ -97,7 +97,7 @@
       "posted_at": "2026-12-17",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Automation Engineering",
       "domain_employer": "false",
@@ -525,6 +525,27 @@
       "match_reasons": [
         "Material-flow or intralogistics evidence",
         "Profile skills: simulation software, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "IT Operations Specialist (m/w/d)* Logistikbranche",
+      "company": "ERS Railways GmbH",
+      "location": "Hamburg",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/ers-railways-gmbh/it-operations-specialist-logistikbranche-hamburg-380219",
+      "posted_at": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "System and Network Administration",
+      "domain_employer": "false",
+      "match_score": 95,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls, optimization or process methods",
         "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
@@ -1741,7 +1762,7 @@
       "posted_at": "2026-12-17",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Supply Chain",
       "domain_employer": "false",
@@ -1768,6 +1789,46 @@
       "match_score": 75,
       "match_reasons": [
         "Engineering specialty stated in the job title",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Lead Workday HCM Consultant",
+      "company": "HÖRMANN Industries GmbH",
+      "location": "Kirchseeon, Bayern, DE",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/69480623/Lead-Workday-HCM-Consultant",
+      "posted_at": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "(Senior) Workday HCM Consultant (m/w/d)",
+      "company": "HÖRMANN Industries GmbH",
+      "location": "Kirchseeon, Bayern, DE",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/69481088/-Senior-Workday-HCM-Consultant-m-w-d-",
+      "posted_at": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
         "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4

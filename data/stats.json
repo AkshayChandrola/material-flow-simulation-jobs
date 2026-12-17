@@ -1,17 +1,17 @@
 {
-  "total_jobs": 105,
-  "active_jobs": 35,
-  "retained_jobs": 70,
+  "total_jobs": 108,
+  "active_jobs": 36,
+  "retained_jobs": 72,
   "target_active_jobs": 50,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "profile_match_rule": "strictly greater than 70%",
-  "active_job_shortfall": 15,
-  "unique_companies": 60,
-  "last_updated": "2026-12-17 14:42 UTC",
+  "active_job_shortfall": 14,
+  "unique_companies": 61,
+  "last_updated": "2026-12-17 20:05 UTC",
   "retention_days": 30,
   "country_counts": {
-    "Germany": 48,
+    "Germany": 51,
     "Austria": 15,
     "Switzerland": 21,
     "Netherlands": 16,
@@ -23,10 +23,10 @@
     "Denmark": 0
   },
   "source_counts": {
-    "Arbeitnow": 66,
+    "Arbeitnow": 67,
     "KNAPP Careers": 9,
     "Lever:mujininc": 3,
-    "Softgarden:intralogistics-hoermann-gruppe": 19,
+    "Softgarden:intralogistics-hoermann-gruppe": 21,
     "TGW Careers": 7,
     "Workable:exotec": 1
   }
