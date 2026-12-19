@@ -1,9 +1,51 @@
 {
-  "updated_at": "2026-12-19 13:40 UTC",
-  "job_count": 126,
+  "updated_at": "2026-12-19 19:23 UTC",
+  "job_count": 128,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
+    {
+      "title": "Senior Robotics Engineer",
+      "company": "Inbolt.com",
+      "location": "Paris, FR",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/inboltcom/senior-robotics-engineer-paris-271394",
+      "posted_at": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Engineering",
+      "domain_employer": "false",
+      "match_score": 100,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Lead Robotics Engineer",
+      "company": "Inbolt.com",
+      "location": "Paris, FR",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/inboltcom/lead-robotics-engineer-paris-324056",
+      "posted_at": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Engineering",
+      "domain_employer": "false",
+      "match_score": 100,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
     {
       "title": "UAV / Robotics Integration Field Engineer - Hardware",
       "company": "Se3",
@@ -202,7 +244,7 @@
       "posted_at": "2026-12-18",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Operations",
       "domain_employer": "false",
@@ -1000,7 +1042,7 @@
       "posted_at": "2026-12-18",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-19",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "",
       "domain_employer": "false",
