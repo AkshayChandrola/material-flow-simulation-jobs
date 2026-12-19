@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19 02:52 UTC",
-  "job_count": 123,
+  "updated_at": "2026-12-19 13:40 UTC",
+  "job_count": 126,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
@@ -13,7 +13,7 @@
       "posted_at": "2026-12-18",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-19",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Hardware Development",
       "domain_employer": "false",
@@ -131,6 +131,27 @@
       "profile_match_version": 4
     },
     {
+      "title": "Senior Flight Control Law Engineer (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "location": "Gilching, Bayern, Germany",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-flight-control-law-engineer-gilching-256085",
+      "posted_at": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Software",
+      "domain_employer": "false",
+      "match_score": 99,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Research Engineer,  Robotics",
       "company": "Mistral.ai",
       "location": "Paris",
@@ -139,7 +160,7 @@
       "posted_at": "2026-12-19",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Science",
       "domain_employer": "false",
@@ -656,6 +677,27 @@
       "profile_match_version": 4
     },
     {
+      "title": "CAD Design Engineer -Thermal Control System",
+      "company": "The Exploration Company",
+      "location": "Munich, Germany",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-thermal-control-system-munich-302333",
+      "posted_at": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Engineering",
+      "domain_employer": "false",
+      "match_score": 95,
+      "match_reasons": [
+        "Simulation role/software with relevant industrial context",
+        "Profile skills: automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Senior SAP Business Consultant Logistics & AI",
       "company": "Aveniq AG",
       "location": "Baden, Aargau, Schweiz",
@@ -887,6 +929,27 @@
       "profile_match_version": 4
     },
     {
+      "title": "Test Engineer für automatisiertes Testing - Digital Key (m/w/d) in Ingolstadt",
+      "company": "Technica Engineering GmbH",
+      "location": "Gaimersheim, Bayern, Germany",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/technica-engineering-gmbh/test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
+      "posted_at": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Functional Integration Dep. 2026",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Test Automation Engineer (f/m/d)",
       "company": "ecosio",
       "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
@@ -958,7 +1021,7 @@
       "posted_at": "2026-12-18",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Customer Cluster Finance",
       "domain_employer": "false",
@@ -1372,7 +1435,7 @@
     {
       "title": "PLC Commissioning Engineer - Siemens TIA / Automation Engineer (m/f/d)",
       "company": "KNAPP AG",
-      "location": "Wien | Klagenfurt | Hart bei Graz, Austria",
+      "location": "Klagenfurt | Wien | Hart bei Graz, Austria",
       "country": "Austria",
       "url": "https://www.knapp.com/en/jobs/plc-commissioning-engineer-siemens-tia-automation-engineer-m-f-d",
       "posted_at": "",
@@ -2036,7 +2099,7 @@
       "posted_at": "2026-12-18",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Structures",
       "domain_employer": "false",
