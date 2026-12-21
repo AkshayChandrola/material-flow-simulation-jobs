@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21 02:52 UTC",
-  "job_count": 133,
+  "updated_at": "2026-12-21 17:20 UTC",
+  "job_count": 139,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
@@ -76,7 +76,7 @@
       "posted_at": "2026-12-18",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-21",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Automation Engineering",
       "domain_employer": "false",
@@ -168,6 +168,48 @@
       "match_reasons": [
         "Engineering specialty stated in the job title",
         "Profile skills: programming or data tools, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Junior Data Engineer (m/w/d) – Schwerpunkt Data Warehouse und KI",
+      "company": "OSCAR GmbH",
+      "location": "Cologne",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/oscar-gmbh/junior-data-engineer-schwerpunkt-data-warehouse-und-ki-cologne-370005",
+      "posted_at": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Data Processing Data Engineer",
+      "domain_employer": "false",
+      "match_score": 99,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Junior Data & Automation Engineer",
+      "company": "Pigment",
+      "location": "Paris",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
+      "posted_at": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Business Automation",
+      "domain_employer": "false",
+      "match_score": 99,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls",
         "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
@@ -719,6 +761,27 @@
       "profile_match_version": 4
     },
     {
+      "title": "Growth Engineer – Outbound & Data Automation (m/w/d)",
+      "company": "eFLY Marketplace Services GmbH",
+      "location": "Stuttgart",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/growth-engineer-outbound-data-automation-stuttgart-301510",
+      "posted_at": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "CRM Direct Marketing",
+      "domain_employer": "false",
+      "match_score": 95,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Robot Foundation Models Engineer (VLA & VLM)",
       "company": "Gravis Robotics",
       "location": "Zurich",
@@ -748,7 +811,7 @@
       "posted_at": "2026-12-20",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Operations",
       "domain_employer": "false",
@@ -790,7 +853,7 @@
       "posted_at": "2026-12-18",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-21",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "SAP Consulting (APS)",
       "domain_employer": "false",
@@ -1013,6 +1076,27 @@
       "profile_match_version": 4
     },
     {
+      "title": "Senior Controls Engineer",
+      "company": "AMF Bakery Systems B.V.",
+      "location": "Gorinchem, Zuid-Holland, Nederland",
+      "country": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-251491",
+      "posted_at": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Electrical Engineering",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Security Engineer – Offensive Automation & WAF (m/f/d)",
       "company": "Auto1Group",
       "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
@@ -1042,7 +1126,7 @@
       "posted_at": "2026-12-20",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-21",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Messaging Development",
       "domain_employer": "false",
@@ -1853,6 +1937,27 @@
       "profile_match_version": 4
     },
     {
+      "title": "Data Engineering & Analytics Manager",
+      "company": "Insify",
+      "location": "Amsterdam",
+      "country": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/insify/data-engineering-analytics-manager-amsterdam-370873",
+      "posted_at": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Tech",
+      "domain_employer": "false",
+      "match_score": 86,
+      "match_reasons": [
+        "Simulation role/software with relevant industrial context",
+        "Profile skills: programming or data tools, automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Junior Data Analyst",
       "company": "Careerstrengo",
       "location": "Utrecht",
@@ -2440,7 +2545,7 @@
     {
       "title": "SAP EWM Senior Consultant für Logistikprojekte (m/f/d)",
       "company": "KNAPP IT Solutions GmbH",
-      "location": "Wien | Klagenfurt | Raaba-Grambach, Austria",
+      "location": "Klagenfurt | Wien | Raaba-Grambach, Austria",
       "country": "Austria",
       "url": "https://www.knapp.com/en/jobs/sap-ewm-senior-consultant-fuer-logistikprojekte-m-f-d",
       "posted_at": "",
@@ -2534,6 +2639,27 @@
       "match_reasons": [
         "Material-flow or intralogistics evidence",
         "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Software Project Manager (Warehouse Management)",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Zurich, Zürich, Switzerland",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/software-project-manager-warehouse-management-zurich-108761",
+      "posted_at": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Projectlead & Business Analyst",
+      "domain_employer": "false",
+      "match_score": 74,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls",
+        "Related technical role"
       ],
       "profile_match_version": 4
     },
