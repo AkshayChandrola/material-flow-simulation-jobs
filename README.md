@@ -9,7 +9,7 @@ The collector uses public job-board feeds and official career listings from Arbe
 ## Live job dashboard
 
 <!-- jobs:start -->
-**37 active jobs above 70% profile fit** · **Target:** 50 (**shortfall: 13**) · **Retained:** 110 · **Last scan:** 2026-12-22 21:08 UTC · **Refresh:** every 8 hours (UTC)
+**36 active jobs above 70% profile fit** · **Target:** 50 (**shortfall: 14**) · **Retained:** 111 · **Last scan:** 2026-12-23 03:49 UTC · **Refresh:** every 8 hours (UTC)
 
 [All jobs JSON](data/jobs.json) · [Country/source statistics](data/stats.json)
 
@@ -184,7 +184,7 @@ _No matching openings in the latest scan._
 | --- | --- | --- | --- | --- | --- | --- |
 | [Senior Robotics Engineer](https://www.arbeitnow.fr/jobs/companies/inboltcom/senior-robotics-engineer-paris-271394) | 100% | Engineering specialty stated in the job title; Profile skills: programming or data tools, automation or controls, optimization or process methods; Role title matches the profile's engineering specialties | Inbolt.com | Paris, FR | 2026-12-19 | Retained |
 | [Lead Robotics Engineer](https://www.arbeitnow.fr/jobs/companies/inboltcom/lead-robotics-engineer-paris-324056) | 100% | Engineering specialty stated in the job title; Profile skills: programming or data tools, automation or controls, optimization or process methods; Role title matches the profile's engineering specialties | Inbolt.com | Paris, FR | 2026-12-19 | Retained |
-| [Stagiaire Data Analyst – Reporting & Automatisation H/F](https://www.arbeitnow.fr/jobs/companies/agence-du-numerique-en-sante/stagiaire-data-analyst-reporting-automatisation-h-f-paris-322522) | 99% | Engineering specialty stated in the job title; Profile skills: programming or data tools, automation or controls; Role title matches the profile's engineering specialties | Agence du Numérique en Santé | Paris, Île-de-France, France | 2026-12-22 | Active |
+| [Stagiaire Data Analyst – Reporting & Automatisation H/F](https://www.arbeitnow.fr/jobs/companies/agence-du-numerique-en-sante/stagiaire-data-analyst-reporting-automatisation-h-f-paris-322522) | 99% | Engineering specialty stated in the job title; Profile skills: programming or data tools, automation or controls; Role title matches the profile's engineering specialties | Agence du Numérique en Santé | Paris, Île-de-France, France | 2026-12-22 | Retained |
 | [Junior Data & Automation Engineer](https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956) | 99% | Engineering specialty stated in the job title; Profile skills: programming or data tools, automation or controls; Role title matches the profile's engineering specialties | Pigment | Paris | 2026-12-21 | Retained |
 | [Research Engineer,  Robotics](https://www.arbeitnow.fr/jobs/companies/mistralai/research-engineer-robotics-paris-143465) | 99% | Engineering specialty stated in the job title; Profile skills: programming or data tools, automation or controls; Role title matches the profile's engineering specialties | Mistral.ai | Paris | 2026-12-19 | Retained |
 | [Robotics Application Engineer - France](https://www.arbeitnow.fr/jobs/companies/inboltcom/robotics-application-engineer-france-paris-195794) | 99% | Engineering specialty stated in the job title; Profile skills: programming or data tools, automation or controls; Role title matches the profile's engineering specialties | Inbolt.com | Paris, FR | 2026-12-10 | Retained |
