@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-12-23 03:49 UTC",
-  "job_count": 147,
+  "updated_at": "2026-12-23 15:18 UTC",
+  "job_count": 152,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
+    {
+      "title": "IT Business Process Engineer (AMOS)",
+      "company": "OnTarget Communications",
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/it-business-process-engineer-amos-basel-138537",
+      "posted_at": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 100,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
     {
       "title": "Senior Robotics Engineer",
       "company": "Inbolt.com",
@@ -782,6 +803,27 @@
       "profile_match_version": 4
     },
     {
+      "title": "Application Engineer (m/w/d) für Lager- und Fördertechnik – Intralogistik",
+      "company": "HÖRMANN Industries GmbH",
+      "location": "München, Bayern, DE",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/69560608/Application-Engineer-m-w-d-f%C3%BCr-Lager--und-F%C3%B6rdertechnik-%E2%80%93-Intralogistik",
+      "posted_at": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 95,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Senior Consultant (w/m/d) - Supply Chain Strategy",
       "company": "Miebach Consulting GmbH",
       "location": "Zürich, Schweiz, Zürich, Schweiz",
@@ -790,7 +832,7 @@
       "posted_at": "2026-12-22",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-23",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Consulting (Seniors)",
       "domain_employer": "false",
@@ -1118,12 +1160,33 @@
       "profile_match_version": 4
     },
     {
+      "title": "Development Engineer Electric Hardware Controls",
+      "company": "TGW Logistics",
+      "location": "Wels, Austria",
+      "country": "Austria",
+      "url": "https://www.tgw-group.com/en/career/jobs/detail/development-engineer-electric-hardware-controls-1205",
+      "posted_at": "",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "source": "TGW Careers",
+      "tags": "Development / Software / IT",
+      "domain_employer": "true",
+      "match_score": 87,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Application Engineer (m/w/d) – Intralogistik",
       "company": "HÖRMANN Industries GmbH",
       "location": "Frohnleiten, Steiermark, AT",
       "country": "Austria",
       "url": "https://karriere.hoermann-gruppe.com/jobs/69560103/Application-Engineer-m-w-d-%E2%80%93-Intralogistik",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-23",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-23",
       "status": "active",
@@ -1134,6 +1197,48 @@
       "match_reasons": [
         "Material-flow or intralogistics evidence",
         "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Application Engineer (m/w/d) für technische Angebotsprojektierung – Intralogistik",
+      "company": "HÖRMANN Industries GmbH",
+      "location": "Dortmund, Nordrhein-Westfalen, DE",
+      "country": "Germany",
+      "url": "https://karriere.hoermann-gruppe.com/jobs/69561118/Application-Engineer-m-w-d-f%C3%BCr-technische-Angebotsprojektierung-%E2%80%93-Intralogistik",
+      "posted_at": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "source": "Softgarden:intralogistics-hoermann-gruppe",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Karlsruhe, Baden-Württemberg, Deutschland",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-379961",
+      "posted_at": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Customer Cluster Finance",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools",
         "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
@@ -1750,7 +1855,7 @@
     {
       "title": "PLC Commissioning Engineer - Siemens TIA / Automation Engineer (m/f/d)",
       "company": "KNAPP AG",
-      "location": "Wien | Klagenfurt | Hart bei Graz, Austria",
+      "location": "Klagenfurt | Wien | Hart bei Graz, Austria",
       "country": "Austria",
       "url": "https://www.knapp.com/en/jobs/plc-commissioning-engineer-siemens-tia-automation-engineer-m-f-d",
       "posted_at": "",
@@ -2310,7 +2415,7 @@
       "posted_at": "2026-12-22",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-23",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "AI/ML",
       "domain_employer": "false",
@@ -2457,7 +2562,7 @@
       "posted_at": "2026-12-22",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-23",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "",
       "domain_employer": "false",
@@ -2691,7 +2796,7 @@
     {
       "title": "SAP EWM Senior Consultant für Logistikprojekte (m/f/d)",
       "company": "KNAPP IT Solutions GmbH",
-      "location": "Klagenfurt | Wien | Raaba-Grambach, Austria",
+      "location": "Wien | Klagenfurt | Raaba-Grambach, Austria",
       "country": "Austria",
       "url": "https://www.knapp.com/en/jobs/sap-ewm-senior-consultant-fuer-logistikprojekte-m-f-d",
       "posted_at": "",
