@@ -9,11 +9,11 @@ The collector uses public job-board feeds and official career listings from Arbe
 ## Live job dashboard
 
 <!-- jobs:start -->
-**38 active jobs above 70% profile fit** · **Target:** 50 (**shortfall: 12**) · **Retained:** 124 · **Last scan:** 2026-12-24 20:55 UTC · **Refresh:** every 8 hours (UTC)
+**38 active jobs above 70% profile fit** · **Target:** 50 (**shortfall: 12**) · **Retained:** 125 · **Last scan:** 2026-12-25 03:38 UTC · **Refresh:** every 8 hours (UTC)
 
 [All jobs JSON](data/jobs.json) · [Country/source statistics](data/stats.json)
 
-Browse by country: [Germany (79)](#germany) · [Austria (19)](#austria) · [Switzerland (32)](#switzerland) · [Netherlands (20)](#netherlands) · [Belgium (0)](#belgium) · [Luxembourg (0)](#luxembourg) · [France (12)](#france) · [Poland (0)](#poland) · [Czechia (0)](#czechia) · [Denmark (0)](#denmark)
+Browse by country: [Germany (79)](#germany) · [Austria (19)](#austria) · [Switzerland (32)](#switzerland) · [Netherlands (21)](#netherlands) · [Belgium (0)](#belgium) · [Luxembourg (0)](#luxembourg) · [France (12)](#france) · [Poland (0)](#poland) · [Czechia (0)](#czechia) · [Denmark (0)](#denmark)
 
 ### Germany
 
@@ -127,7 +127,7 @@ Browse by country: [Germany (79)](#germany) · [Austria (19)](#austria) · [Swit
 
 | Role | Fit | Why it matches | Company | Location | Posted | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| [IT Business Process Engineer (AMOS) - Aviation](https://www.arbeitnow.ch/jobs/companies/ontarget-communications/it-business-process-engineer-amos-aviation-basel-305632) | 100% | Engineering specialty stated in the job title; Profile skills: programming or data tools, automation or controls, optimization or process methods; Role title matches the profile's engineering specialties | OnTarget Communications | Basel, Basel-Stadt, Switzerland | 2026-12-23 | Active |
+| [IT Business Process Engineer (AMOS) - Aviation](https://www.arbeitnow.ch/jobs/companies/ontarget-communications/it-business-process-engineer-amos-aviation-basel-305632) | 100% | Engineering specialty stated in the job title; Profile skills: programming or data tools, automation or controls, optimization or process methods; Role title matches the profile's engineering specialties | OnTarget Communications | Basel, Basel-Stadt, Switzerland | 2026-12-23 | Retained |
 | [IT Business Process Engineer (AMOS)](https://www.arbeitnow.ch/jobs/companies/ontarget-communications/it-business-process-engineer-amos-basel-138537) | 100% | Engineering specialty stated in the job title; Profile skills: programming or data tools, automation or controls, optimization or process methods; Role title matches the profile's engineering specialties | OnTarget Communications | Basel, Basel-Stadt, Switzerland | 2026-12-23 | Retained |
 | [Robotics & Calibration Engineer](https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404) | 100% | Engineering specialty stated in the job title; Profile skills: programming or data tools, automation or controls, optimization or process methods; Role title matches the profile's engineering specialties | CDDS AG | Zürich | 2026-12-18 | Retained |
 | [Senior Data Warehouse Engineer / Pentaho Spezialist](https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-data-warehouse-engineer-pentaho-spezialist-zurich-257192) | 100% | Engineering specialty stated in the job title; Profile skills: programming or data tools, automation or controls, optimization or process methods; Role title matches the profile's engineering specialties | Coopers Group AG | Zürich | 2026-12-17 | Retained |
@@ -183,6 +183,7 @@ Browse by country: [Germany (79)](#germany) · [Austria (19)](#austria) · [Swit
 | [ML Researcher - Digital Twin](https://www.arbeitnow.nl/jobs/companies/cuspai/ml-researcher-digital-twin-amsterdam-34416) | 82% | Simulation role/software with relevant industrial context; Profile skills: automation or controls, optimization or process methods; Related technical role | Cuspai | Amsterdam, NL | 2026-12-22 | Retained |
 | [Senior Machine Learning Engineer, LLM Inference Optimization](https://www.arbeitnow.nl/jobs/companies/nebius/senior-machine-learning-engineer-llm-inference-optimization-amsterdam-94384) | 82% | Simulation role/software with relevant industrial context; Profile skills: programming or data tools, optimization or process methods; Related technical role | Nebius | Amsterdam | 2026-12-10 | Retained |
 | [Junior Business Data Analyst](https://www.arbeitnow.nl/jobs/companies/cefetra-group-bv/junior-business-data-analyst-alkmaar-83932) | 76% | Related manufacturing, automation, logistics, or systems domain; Profile skills: programming or data tools, automation or controls; Related technical role | Cefetra Group BV | Alkmaar, Noord-Holland, Netherlands | 2026-12-21 | Retained |
+| [Senior Business Developer - Ports & Logistics](https://www.arbeitnow.nl/jobs/companies/all-your-bi/senior-business-developer-ports-logistics-rotterdam-379586) | 75% | Engineering specialty stated in the job title; Role title matches the profile's engineering specialties | All Your BI | Rotterdam, Zuid-Holland, Netherlands | 2026-12-25 | Active |
 | [Senior DTC Demand Planner - Supply Chain EMEA (m/w/d)](https://www.arbeitnow.nl/jobs/companies/arcteryx/senior-dtc-demand-planner-supply-chain-emea-amsterdam-243064) | 75% | Logistics or production planning role; Role title matches the profile's engineering specialties | ARC'TERYX | Amsterdam | 2026-12-17 | Retained |
 
 ### Belgium
