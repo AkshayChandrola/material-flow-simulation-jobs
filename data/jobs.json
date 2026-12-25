@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-12-25 03:38 UTC",
-  "job_count": 163,
+  "updated_at": "2026-12-25 15:17 UTC",
+  "job_count": 168,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
+    {
+      "title": "IT Business Process Engineer (AMOS) - Aviation",
+      "company": "OnTarget Communications",
+      "location": "Bordeaux, Nouvelle-Aquitaine, France",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/it-business-process-engineer-amos-aviation-bordeaux-331556",
+      "posted_at": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 100,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
     {
       "title": "IT Business Process Engineer (AMOS) - Aviation",
       "company": "OnTarget Communications",
@@ -1286,6 +1307,48 @@
       "profile_match_version": 4
     },
     {
+      "title": "Customer Success & Support Manager | Full Time (m/w/d)",
+      "company": "CONROO GmbH",
+      "location": "Munich",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/customer-success-support-manager-full-time-munich-217492",
+      "posted_at": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Customer Service",
+      "domain_employer": "false",
+      "match_score": 89,
+      "match_reasons": [
+        "Simulation role/software with relevant industrial context",
+        "Profile skills: simulation software, automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Controls Engineer",
+      "company": "AMF Bakery Systems B.V.",
+      "location": "Gorinchem, Zuid-Holland, Nederland",
+      "country": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-421496",
+      "posted_at": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Electrical Engineering",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Forward Deployed Robotics Engineer – Hardware, Software & Customer Installations (m/f/d)",
       "company": "Batch Robotics GmbH",
       "location": "Munich",
@@ -2273,6 +2336,27 @@
       "profile_match_version": 4
     },
     {
+      "title": "Junior Data Analyst",
+      "company": "Careerstrengo",
+      "location": "Utrecht",
+      "country": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/careerstrengo/junior-data-analyst-utrecht-282789",
+      "posted_at": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Product",
+      "domain_employer": "false",
+      "match_score": 86,
+      "match_reasons": [
+        "Simulation role/software with relevant industrial context",
+        "Profile skills: programming or data tools, automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Data Engineering & Analytics Manager",
       "company": "Insify",
       "location": "Amsterdam",
@@ -2701,6 +2785,26 @@
       "profile_match_version": 4
     },
     {
+      "title": "STAGE : Décarbonation des mobilités : modélisation multimodale et simulation multi-agents pour le déploiement d’un service de véhicules intermédiaires légers (VELI) en autopartage H/F",
+      "company": "CESI",
+      "location": "Labège, Occitanie, France",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/cesi/stage-decarbonation-des-mobilites-modelisation-multimodale-et-simulation-multi-agents-pour-le-deploiement-dun-service-de-vehicules-intermediaires-187477",
+      "posted_at": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Recherche",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Simulation role/software with relevant industrial context",
+        "Profile skills: programming or data tools, automation or controls, optimization or process methods"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Senior Business Developer - Ports & Logistics",
       "company": "All Your BI",
       "location": "Rotterdam, Zuid-Holland, Netherlands",
@@ -2963,7 +3067,7 @@
     {
       "title": "SAP EWM Senior Consultant für Logistikprojekte (m/f/d)",
       "company": "KNAPP IT Solutions GmbH",
-      "location": "Wien | Klagenfurt | Raaba-Grambach, Austria",
+      "location": "Klagenfurt | Wien | Raaba-Grambach, Austria",
       "country": "Austria",
       "url": "https://www.knapp.com/en/jobs/sap-ewm-senior-consultant-fuer-logistikprojekte-m-f-d",
       "posted_at": "",
@@ -3279,7 +3383,7 @@
       "posted_at": "2026-12-24",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-25",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Tech",
       "domain_employer": "false",
