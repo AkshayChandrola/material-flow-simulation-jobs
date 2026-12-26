@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 03:36 UTC",
-  "job_count": 171,
+  "updated_at": "2026-12-26 14:30 UTC",
+  "job_count": 173,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
@@ -929,6 +929,27 @@
       "profile_match_version": 4
     },
     {
+      "title": "Senior Supply Chain Specialist",
+      "company": "Storiogroup",
+      "location": "Ypenburg, NL",
+      "country": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/storiogroup/senior-supply-chain-specialist-ypenburg-nl-337262",
+      "posted_at": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Sales & Operations",
+      "domain_employer": "false",
+      "match_score": 95,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Data Center Warehouse Specialist",
       "company": "Nebius",
       "location": "Amsterdam",
@@ -1336,7 +1357,7 @@
       "posted_at": "2026-12-25",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-26",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Customer Service",
       "domain_employer": "false",
@@ -1345,6 +1366,27 @@
         "Simulation role/software with relevant industrial context",
         "Profile skills: simulation software, automation or controls",
         "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Robotics Operations Specialist",
+      "company": "Mistral.ai",
+      "location": "Paris",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/robotics-operations-specialist-paris-207797",
+      "posted_at": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Science",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
     },
@@ -2855,7 +2897,7 @@
       "posted_at": "2026-12-25",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-26",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Revenue Growth",
       "domain_employer": "false",
