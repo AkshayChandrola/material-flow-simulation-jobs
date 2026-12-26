@@ -9,11 +9,11 @@ The collector uses public job-board feeds and official career listings from Arbe
 ## Live job dashboard
 
 <!-- jobs:start -->
-**43 active jobs above 70% profile fit** · **Target:** 50 (**shortfall: 7**) · **Retained:** 130 · **Last scan:** 2026-12-26 14:30 UTC · **Refresh:** every 8 hours (UTC)
+**44 active jobs above 70% profile fit** · **Target:** 50 (**shortfall: 6**) · **Retained:** 130 · **Last scan:** 2026-12-26 19:47 UTC · **Refresh:** every 8 hours (UTC)
 
 [All jobs JSON](data/jobs.json) · [Country/source statistics](data/stats.json)
 
-Browse by country: [Germany (81)](#germany) · [Austria (19)](#austria) · [Switzerland (33)](#switzerland) · [Netherlands (25)](#netherlands) · [Belgium (0)](#belgium) · [Luxembourg (0)](#luxembourg) · [France (15)](#france) · [Poland (0)](#poland) · [Czechia (0)](#czechia) · [Denmark (0)](#denmark)
+Browse by country: [Germany (81)](#germany) · [Austria (19)](#austria) · [Switzerland (34)](#switzerland) · [Netherlands (25)](#netherlands) · [Belgium (0)](#belgium) · [Luxembourg (0)](#luxembourg) · [France (15)](#france) · [Poland (0)](#poland) · [Czechia (0)](#czechia) · [Denmark (0)](#denmark)
 
 ### Germany
 
@@ -151,6 +151,7 @@ Browse by country: [Germany (81)](#germany) · [Austria (19)](#austria) · [Swit
 | [Test Automation Engineer UiPath/Tosca](https://www.arbeitnow.ch/jobs/companies/infometis-ag/test-automation-engineer-uipath-tosca-zurich-333692) | 87% | Engineering specialty stated in the job title; Profile skills: automation or controls; Role title matches the profile's engineering specialties | Infometis AG | Zürich | 2026-12-14 | Retained |
 | [Senior Test Analyst Product Control (m/w/d)](https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-test-analyst-product-control-zurich-379960) | 87% | Engineering specialty stated in the job title; Profile skills: automation or controls; Role title matches the profile's engineering specialties | Callista Group AG | Zürich, Zürich, Switzerland | 2026-12-09 | Retained |
 | [Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)](https://www.arbeitnow.ch/jobs/companies/skydio/autonomy-engineer-intern-simulation-robotics-2027-zurich-98157) | 84% | Simulation role/software with relevant industrial context; Profile skills: programming or data tools, automation or controls; Role title matches the profile's engineering specialties; Reduced fit for student or trainee-level role | Skydio | Zurich, Switzerland | 2026-12-18 | Retained |
+| [Senior SAP S/4HANA Consultant Logistics – MM/SD](https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-sap-s-4hana-consultant-logistics-mm-sd-zurich-206592) | 75% | Engineering specialty stated in the job title; Role title matches the profile's engineering specialties | SwissPeak Partners GmbH | Zurich, Zürich, Switzerland | 2026-12-26 | Active |
 | [Senior SAP S/4HANA Consultant Logistics – MM/SD](https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-sap-s-4hana-consultant-logistics-mm-sd-zurich-412582) | 75% | Engineering specialty stated in the job title; Role title matches the profile's engineering specialties | SwissPeak Partners GmbH | Zurich, Zürich, Switzerland | 2026-12-22 | Retained |
 | [Senior SAP S/4HANA Consultant Logistics – MM/SD](https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-sap-s-4hana-consultant-logistics-mm-sd-zurich-119756) | 75% | Engineering specialty stated in the job title; Role title matches the profile's engineering specialties | SwissPeak Partners GmbH | Zurich, Zürich, Switzerland | 2026-12-17 | Retained |
 | [Data Warehouse & BI Developer](https://www.arbeitnow.ch/jobs/companies/talmatch-gmbh/data-warehouse-bi-developer-zurich-26710) | 75% | Engineering specialty stated in the job title; Role title matches the profile's engineering specialties | Talmatch GmbH | Zürich | 2026-12-16 | Retained |

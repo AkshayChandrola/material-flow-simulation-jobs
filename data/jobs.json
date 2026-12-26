@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 14:30 UTC",
-  "job_count": 173,
+  "updated_at": "2026-12-26 19:47 UTC",
+  "job_count": 174,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
@@ -2865,6 +2865,26 @@
         "Related manufacturing, automation, logistics, or systems domain",
         "Profile skills: programming or data tools, automation or controls",
         "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior SAP S/4HANA Consultant Logistics – MM/SD",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Zurich, Zürich, Switzerland",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-sap-s-4hana-consultant-logistics-mm-sd-zurich-206592",
+      "posted_at": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
     },
