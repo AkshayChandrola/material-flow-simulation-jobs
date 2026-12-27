@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-12-27 03:04 UTC",
-  "job_count": 174,
+  "updated_at": "2026-12-27 14:55 UTC",
+  "job_count": 188,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
+    {
+      "title": "Senior Control Systems Engineer – Vehicle Dynamics & Abstraction (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "location": "Gilching, Bayern, Germany",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-control-systems-engineer-vehicle-dynamics-abstraction-gilching-236324",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Software",
+      "domain_employer": "false",
+      "match_score": 100,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
     {
       "title": "IT Business Process Engineer (AMOS) - Aviation",
       "company": "OnTarget Communications",
@@ -929,6 +950,69 @@
       "profile_match_version": 4
     },
     {
+      "title": "Senior / Principal Consultant SAP IBP (m/w/d) Supply Chain Planning",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Plan",
+      "domain_employer": "false",
+      "match_score": 95,
+      "match_reasons": [
+        "Logistics or production planning role",
+        "Profile skills: automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Manufacturing Engineer (m/w/d)",
+      "company": "Isembard",
+      "location": "Hamburg",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/isembard/manufacturing-engineer-hamburg-121110",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Production",
+      "domain_employer": "false",
+      "match_score": 95,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Fertigungsingenieur (m/w/d)",
+      "company": "Isembard",
+      "location": "Hamburg",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/isembard/fertigungsingenieur-hamburg-242121",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Production",
+      "domain_employer": "false",
+      "match_score": 95,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Senior Supply Chain Specialist",
       "company": "Storiogroup",
       "location": "Ypenburg, NL",
@@ -1366,6 +1450,69 @@
         "Simulation role/software with relevant industrial context",
         "Profile skills: simulation software, automation or controls",
         "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Supply Chain Analyst (m/w/d)",
+      "company": "Isembard",
+      "location": "Hamburg",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/isembard/supply-chain-analyst-hamburg-34522",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Quality and Supply Chain",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Supply Chain Analyst (m/w/d)",
+      "company": "Isembard",
+      "location": "Hamburg",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/isembard/supply-chain-analyst-hamburg-158879",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Quality and Supply Chain",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "(Senior) Consultant SAP PP/DS (m/w/d) Supply Chain Planning",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Manufacturing ERP",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Logistics or production planning role",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
     },
@@ -2407,7 +2554,7 @@
       "posted_at": "2026-12-25",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-27",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Product",
       "domain_employer": "false",
@@ -2638,6 +2785,111 @@
       "profile_match_version": 4
     },
     {
+      "title": "Senior Consultant Supply Chain Performance Improvement (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-supply-chain-performance-improvement-heidelberg-454825",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "E2E Value Chain & Integration",
+      "domain_employer": "false",
+      "match_score": 83,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Consultant SAP PP - S/4HANA Manufacturing (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-s-4hana-manufacturing-heidelberg-450717",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Manufacturing ERP",
+      "domain_employer": "false",
+      "match_score": 83,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Consultant SAP DM (m/w/d) Digital Manufacturing",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Manufacturing MES",
+      "domain_employer": "false",
+      "match_score": 83,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Business Consultant Supply Chain Planning (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-business-consultant-supply-chain-planning-heidelberg-308757",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Plan",
+      "domain_employer": "false",
+      "match_score": 83,
+      "match_reasons": [
+        "Logistics or production planning role",
+        "Profile skills: optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "(Senior) Consultant Business Process Management / Supply Chain Management (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-business-process-management-supply-chain-management-heidelberg-164391",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Business Process Management & Analytics (BPMA)",
+      "domain_employer": "false",
+      "match_score": 83,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Senior Consultant (w/m/d) - Supply Chain Planning",
       "company": "Miebach Consulting GmbH",
       "location": "Frankfurt am Main, Hessen, Deutschland",
@@ -2701,6 +2953,48 @@
       "profile_match_version": 4
     },
     {
+      "title": "Operations Manager (m/w/d)",
+      "company": "Isembard",
+      "location": "Hamburg",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/isembard/operations-manager-hamburg-494720",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Production",
+      "domain_employer": "false",
+      "match_score": 82,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls, optimization or process methods",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Operations Manager (m/w/d)",
+      "company": "Isembard",
+      "location": "Hamburg",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/isembard/operations-manager-hamburg-33153",
+      "posted_at": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Production",
+      "domain_employer": "false",
+      "match_score": 82,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: automation or controls, optimization or process methods",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Teamleiter (m/w/d) - Automation & Instandhaltung",
       "company": "Teampicnic",
       "location": "Berlin, Berlin",
@@ -2709,7 +3003,7 @@
       "posted_at": "2026-12-25",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-27",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Operations",
       "domain_employer": "false",
