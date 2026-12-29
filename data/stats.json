@@ -1,17 +1,17 @@
 {
-  "total_jobs": 194,
+  "total_jobs": 195,
   "active_jobs": 38,
-  "retained_jobs": 156,
+  "retained_jobs": 157,
   "target_active_jobs": 50,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "profile_match_rule": "strictly greater than 70%",
   "active_job_shortfall": 12,
-  "unique_companies": 89,
-  "last_updated": "2026-12-29 05:05 UTC",
+  "unique_companies": 90,
+  "last_updated": "2026-12-29 16:02 UTC",
   "retention_days": 30,
   "country_counts": {
-    "Germany": 100,
+    "Germany": 101,
     "Austria": 19,
     "Switzerland": 34,
     "Netherlands": 25,
@@ -23,7 +23,7 @@
     "Denmark": 0
   },
   "source_counts": {
-    "Arbeitnow": 148,
+    "Arbeitnow": 149,
     "KNAPP Careers": 9,
     "Lever:mujininc": 3,
     "Softgarden:intralogistics-hoermann-gruppe": 25,

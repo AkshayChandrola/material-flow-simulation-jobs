@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29 05:05 UTC",
-  "job_count": 194,
+  "updated_at": "2026-12-29 16:02 UTC",
+  "job_count": 195,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
@@ -13,7 +13,7 @@
       "posted_at": "2026-12-28",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-29",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "",
       "domain_employer": "false",
@@ -1513,6 +1513,27 @@
         "Simulation role/software with relevant industrial context",
         "Profile skills: simulation software, automation or controls",
         "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Manufacturing & Quality Engineer – AI & Automation (m/w/d)",
+      "company": "Probatix Health GmbH",
+      "location": "Berlin",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/probatix-health-gmbh/manufacturing-quality-engineer-ai-automation-berlin-94158",
+      "posted_at": "2026-12-29",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Quality Management",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
     },
