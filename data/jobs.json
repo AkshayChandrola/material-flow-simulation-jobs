@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30 15:40 UTC",
-  "job_count": 204,
+  "updated_at": "2026-12-30 21:43 UTC",
+  "job_count": 208,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
@@ -294,6 +294,69 @@
       "match_reasons": [
         "Engineering specialty stated in the job title",
         "Profile skills: programming or data tools, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Founding Robotics Engineer - Simulation / RL",
+      "company": "Z3 Industries GmbH",
+      "location": "Stuttgart",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-simulation-rl-stuttgart-333931",
+      "posted_at": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Automation Engineering",
+      "domain_employer": "false",
+      "match_score": 99,
+      "match_reasons": [
+        "Simulation role/software with relevant industrial context",
+        "Profile skills: programming or data tools, automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Founding Robotics Engineer - Navigation and Safety",
+      "company": "Z3 Industries GmbH",
+      "location": "Stuttgart",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-navigation-and-safety-stuttgart-420952",
+      "posted_at": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Automation Engineering",
+      "domain_employer": "false",
+      "match_score": 99,
+      "match_reasons": [
+        "Material-flow or intralogistics evidence",
+        "Profile skills: programming or data tools, automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Founding Robotics Engineer - Manipulation",
+      "company": "Z3 Industries GmbH",
+      "location": "Stuttgart",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-manipulation-stuttgart-486773",
+      "posted_at": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Automation Engineering",
+      "domain_employer": "false",
+      "match_score": 99,
+      "match_reasons": [
+        "Simulation role/software with relevant industrial context",
+        "Profile skills: programming or data tools, automation or controls",
         "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
@@ -1549,6 +1612,27 @@
       "status": "active",
       "source": "Arbeitnow",
       "tags": "Electrical Engineering",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Elektroplaner/Hardware Engineer Automation 80-100% (m/w/x)",
+      "company": "Autexis AG",
+      "location": "Lenzburg, Aargau, Schweiz",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/elektroplaner-hardware-engineer-automation-80-100-lenzburg-130306",
+      "posted_at": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Process",
       "domain_employer": "false",
       "match_score": 87,
       "match_reasons": [
