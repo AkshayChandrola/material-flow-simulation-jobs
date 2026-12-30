@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-12-30 03:55 UTC",
-  "job_count": 198,
+  "updated_at": "2026-12-30 15:40 UTC",
+  "job_count": 204,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
+    {
+      "title": "Production Quality Control Specialist (Software/Electronics)",
+      "company": "Wingtra 2",
+      "location": "Zürich",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/production-quality-control-specialist-software-electronics-zurich-216316",
+      "posted_at": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Operations",
+      "domain_employer": "false",
+      "match_score": 100,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools, automation or controls, optimization or process methods",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
     {
       "title": "IT Business Process Engineer - Aviation",
       "company": "OnTarget Communications",
@@ -1513,6 +1534,27 @@
         "Simulation role/software with relevant industrial context",
         "Profile skills: simulation software, automation or controls",
         "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Controls Engineer",
+      "company": "AMF Bakery Systems B.V.",
+      "location": "Gorinchem, Zuid-Holland, Nederland",
+      "country": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-341363",
+      "posted_at": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Electrical Engineering",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: automation or controls",
+        "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
     },
@@ -3310,6 +3352,27 @@
       "profile_match_version": 4
     },
     {
+      "title": "Head of Production & Manufacturing Engineering",
+      "company": "Wingtra 2",
+      "location": "Zürich",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/head-of-production-manufacturing-engineering-zurich-105789",
+      "posted_at": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Operations",
+      "domain_employer": "false",
+      "match_score": 76,
+      "match_reasons": [
+        "Related manufacturing, automation, logistics, or systems domain",
+        "Profile skills: programming or data tools, automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Junior Business Data Analyst",
       "company": "Cefetra Group BV",
       "location": "Alkmaar, Noord-Holland, Netherlands",
@@ -3999,6 +4062,69 @@
       "match_reasons": [
         "Material-flow or intralogistics evidence",
         "Profile skills: automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Logistics Manager",
+      "company": "Full Stack Supply Co",
+      "location": "Chamonix, France",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/full-stack-supply-co/senior-logistics-manager-chamonix-175900",
+      "posted_at": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Consumer Goods Logistics",
+      "domain_employer": "false",
+      "match_score": 72,
+      "match_reasons": [
+        "Related manufacturing, automation, logistics, or systems domain",
+        "Profile skills: automation or controls, optimization or process methods",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Logistics Manager",
+      "company": "Full Stack Supply Co",
+      "location": "Lausanne, Switzerland",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/full-stack-supply-co/senior-logistics-manager-lausanne-473099",
+      "posted_at": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Consumer Goods Logistics",
+      "domain_employer": "false",
+      "match_score": 72,
+      "match_reasons": [
+        "Related manufacturing, automation, logistics, or systems domain",
+        "Profile skills: automation or controls, optimization or process methods",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Logistics Manager",
+      "company": "Full Stack Supply Co",
+      "location": "Bagnes, Switzerland",
+      "country": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/full-stack-supply-co/senior-logistics-manager-bagnes-74492",
+      "posted_at": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Consumer Goods Logistics",
+      "domain_employer": "false",
+      "match_score": 72,
+      "match_reasons": [
+        "Related manufacturing, automation, logistics, or systems domain",
+        "Profile skills: automation or controls, optimization or process methods",
         "Related technical role"
       ],
       "profile_match_version": 4
