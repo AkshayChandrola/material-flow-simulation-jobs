@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 04:19 UTC",
-  "job_count": 220,
+  "updated_at": "2027-01-01 16:10 UTC",
+  "job_count": 221,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
@@ -328,7 +328,7 @@
       "posted_at": "2026-12-31",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Supply Chain Demand Planning",
       "domain_employer": "false",
@@ -370,7 +370,7 @@
       "posted_at": "2026-12-31",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Professional Engineering Remote Kontakt Thomas intern Benefits Standard FAQ Professional",
       "domain_employer": "false",
@@ -1777,7 +1777,7 @@
       "posted_at": "2026-12-31",
       "first_seen": "2026-12-31",
       "last_seen": "2027-01-01",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Data Scientist",
       "domain_employer": "false",
@@ -3709,6 +3709,26 @@
       "profile_match_version": 4
     },
     {
+      "title": "Supply Chain Engineer (f/m/d)",
+      "company": "Focused",
+      "location": "Darmstadt, DE",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/focused/supply-chain-engineer-darmstadt-237474",
+      "posted_at": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Supply Chain",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Senior SAP S/4HANA Consultant Logistics – MM/SD",
       "company": "SwissPeak Partners GmbH",
       "location": "Zurich, Zürich, Switzerland",
@@ -4031,7 +4051,7 @@
     {
       "title": "SAP EWM Senior Consultant für Logistikprojekte (m/f/d)",
       "company": "KNAPP IT Solutions GmbH",
-      "location": "Wien | Klagenfurt | Raaba-Grambach, Austria",
+      "location": "Klagenfurt | Wien | Raaba-Grambach, Austria",
       "country": "Austria",
       "url": "https://www.knapp.com/en/jobs/sap-ewm-senior-consultant-fuer-logistikprojekte-m-f-d-2",
       "posted_at": "",
@@ -4137,7 +4157,7 @@
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31",
       "last_seen": "2027-01-01",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Projectlead & Business Analyst",
       "domain_employer": "false",
