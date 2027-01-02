@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02 03:51 UTC",
-  "job_count": 222,
+  "updated_at": "2027-01-02 14:54 UTC",
+  "job_count": 229,
   "profile_match_threshold": 70,
   "profile_match_version": 4,
   "jobs": [
@@ -1744,6 +1744,48 @@
         "Simulation role/software with relevant industrial context",
         "Profile skills: simulation software, automation or controls",
         "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Process Intelligence and Supply Chain Transformation Consultant",
+      "company": "celonis",
+      "location": "Paris",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-process-intelligence-and-supply-chain-transformation-consultant-paris-467908",
+      "posted_at": "2027-01-02",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Value Engineering",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Management & Technology Consultant - Supply Chain",
+      "company": "celonis",
+      "location": "Paris",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-management-technology-consultant-supply-chain-paris-251616",
+      "posted_at": "2027-01-02",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Value Engineering",
+      "domain_employer": "false",
+      "match_score": 87,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Profile skills: programming or data tools",
+        "Role title matches the profile's engineering specialties"
       ],
       "profile_match_version": 4
     },
@@ -3667,6 +3709,27 @@
       "profile_match_version": 4
     },
     {
+      "title": "Robotics Project Manager (m/f/d)",
+      "company": "Sereact GmbH",
+      "location": "Stuttgart Schockenriedstr. 17",
+      "country": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/robotics-project-manager-stuttgart-399692",
+      "posted_at": "2027-01-02",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Operations",
+      "domain_employer": "false",
+      "match_score": 76,
+      "match_reasons": [
+        "Related manufacturing, automation, logistics, or systems domain",
+        "Profile skills: programming or data tools, automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Head of Production & Manufacturing Engineering",
       "company": "Wingtra 2",
       "location": "Zürich",
@@ -3730,6 +3793,66 @@
       "profile_match_version": 4
     },
     {
+      "title": "Senior Value Consultant Automotive & Manufacturing",
+      "company": "celonis",
+      "location": "Paris",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-value-consultant-automotive-manufacturing-paris-30042",
+      "posted_at": "2027-01-02",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Value Engineering",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Solution Engineer Automotive & Manufacturing",
+      "company": "celonis",
+      "location": "Paris",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-solution-engineer-automotive-manufacturing-paris-173326",
+      "posted_at": "2027-01-02",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Value Engineering",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Business Transformation Consultant - Automotive & Manufacturing",
+      "company": "celonis",
+      "location": "Paris",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-business-transformation-consultant-automotive-manufacturing-paris-37766",
+      "posted_at": "2027-01-02",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Value Engineering",
+      "domain_employer": "false",
+      "match_score": 75,
+      "match_reasons": [
+        "Engineering specialty stated in the job title",
+        "Role title matches the profile's engineering specialties"
+      ],
+      "profile_match_version": 4
+    },
+    {
       "title": "Supply Chain Engineer (f/m/d)",
       "company": "Focused",
       "location": "Darmstadt, DE",
@@ -3738,7 +3861,7 @@
       "posted_at": "2027-01-01",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-02",
-      "status": "active",
+      "status": "retained",
       "source": "Arbeitnow",
       "tags": "Supply Chain",
       "domain_employer": "false",
@@ -4072,7 +4195,7 @@
     {
       "title": "SAP EWM Senior Consultant für Logistikprojekte (m/f/d)",
       "company": "KNAPP IT Solutions GmbH",
-      "location": "Klagenfurt | Wien | Raaba-Grambach, Austria",
+      "location": "Wien | Klagenfurt | Raaba-Grambach, Austria",
       "country": "Austria",
       "url": "https://www.knapp.com/en/jobs/sap-ewm-senior-consultant-fuer-logistikprojekte-m-f-d-2",
       "posted_at": "",
@@ -4438,6 +4561,27 @@
       "match_reasons": [
         "Material-flow or intralogistics evidence",
         "Profile skills: automation or controls",
+        "Related technical role"
+      ],
+      "profile_match_version": 4
+    },
+    {
+      "title": "Senior Digital Transformation & Process Optimisation Consultant",
+      "company": "celonis",
+      "location": "Paris",
+      "country": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-digital-transformation-process-optimisation-consultant-paris-159064",
+      "posted_at": "2027-01-02",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "status": "active",
+      "source": "Arbeitnow",
+      "tags": "Value Engineering",
+      "domain_employer": "false",
+      "match_score": 72,
+      "match_reasons": [
+        "Related manufacturing, automation, logistics, or systems domain",
+        "Profile skills: programming or data tools, optimization or process methods",
         "Related technical role"
       ],
       "profile_match_version": 4
